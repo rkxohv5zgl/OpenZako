@@ -1,0 +1,43 @@
+name: launch-game
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'scripts/**'
+      - 'dll/**'
+      - '.github/workflows/launch.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: launch-game
+  cancel-in-progress: true
+
+jobs:
+  launch:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download and prepare game
+        shell: pwsh
+        run: ./scripts/prepare.ps1
+
+      - name: Launch MiniGameApp.exe
+        shell: pwsh
+        env:
+          WAIT_SECONDS: ${{ vars.WAIT_SECONDS }}
+          GAME_ARGS: ${{ vars.GAME_ARGS }}
+        run: ./scripts/launch.ps1
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: launch-output
+          path: out/
+          if-no-files-found: warn

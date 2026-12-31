@@ -1,0 +1,48 @@
+# 迷你世界微端直启测试（GitHub Actions）
+
+目标：在 GitHub 托管的 Windows runner 上，下载游戏 → 替换 `MiniGameAppBase.dll` → 带默认参数直接启动 `MiniGameApp.exe`。
+
+## 目录
+
+```text
+.github/workflows/launch.yml   工作流
+scripts/prepare.ps1            下载 + 校验 + 解压 + 替换 DLL
+scripts/launch.ps1             带参数启动 + 收集日志/截图
+dll/MiniGameAppBase.dll        干净 loader（83,174 字节）
+```
+
+## 触发方式
+
+- **只有 push 触发**：推到 `main` 且改动落在 `scripts/**`、`dll/**`、`.github/workflows/launch.yml` 时运行。
+- 没有 `workflow_dispatch`，也不通过 API 手动 dispatch：push 多次没事，API 手动触发多次才容易被 shadowban。
+- 改参数就改 `scripts/launch.ps1`（或设 repo variable `WAIT_SECONDS` / `GAME_ARGS`），push 一次跑一次。
+- `concurrency` 固定一组、`cancel-in-progress`，避免重复触发叠跑。
+
+## 流程
+
+1. `prepare.ps1`
+   - 从 `https://mdownload.mini1.cn/zhengshibeta1620-12-21/firstpatch-3.2.6.2.7z` 下载首包（备站 `ww-mdownload.mini1.cn`）
+   - 校验 SHA-256 `237f15a52a4d01cc9416fbde60e610a5cd8ddbaa97ee44407df9ecfe85bd60c9`
+   - 7z 解压到 `game/`
+   - 用仓库里的 `dll/MiniGameAppBase.dll` 覆盖 `game/MiniGameAppBase.dll`
+2. `launch.ps1`
+   - `Start-Process game\MiniGameApp.exe -ArgumentList "<默认参数>"`
+   - 默认参数：`parenthwnd=0&baseinfo=YWNjb3VudD1NTldQQyZvcGVuc3RyaW5nPSZhcGlpZD0xMTA*`
+     （即 `account=MNWPC&openstring=&apiid=110` 的 Base64，`=` 换成 `*`）
+   - 等 60 秒，记录退出码 / 存活 / 相关进程
+   - 收集 `GameApp.log`、尝试截图
+   - `taskkill /T /F` 收尾
+3. 上传 `out/` 作为 artifact
+
+## 说明
+
+- `MiniGameApp.exe` 不带参数会崩，所以必须传参数；默认参数就是启动器在无账号时算出的那组。
+- 不做“原版 DLL 对照”：ACE 在 CI/VM 环境里不可用，原版路径没有参考价值。
+- 旧链是 `start.mnw → iworldpc.exe → MiniGameApp.exe`，其中 `start.mnw` 会走更新流程；直启可以绕开。
+- `MiniGameAppBase.dll` 是干净 loader：加载 `libiworld.dll`，取 `ttHRnhbN71NODmuH`，用 `(hInstance, NULL, lpCmdLine, nCmdShow)` 调用。
+
+## 已知限制
+
+- GitHub `windows-latest` 是非交互会话，没有真实桌面/GPU；游戏可能因为渲染或显示初始化失败。
+- 日志和截图能给出失败原因；如果进程存活但无画面，说明至少加载链跑通了。
+- 需要能访问 `mdownload.mini1.cn`；runner 在海外，下载可能慢。
