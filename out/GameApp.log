@@ -1,46 +1,46 @@
 [:517] Write path Package PATH:C:/Users/runneradmin/AppData/Roaming/miniworddata110/
-[:524] SystemInfo CPU = Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz, Cores = 2, Memory = 16378mb
+[:524] SystemInfo CPU = AMD EPYC 9V74 80-Core Processor , Cores = 2, Memory = 16378mb
 [:540] SystemInfo ComputerName = runnervm8z2it, UserName = runneradmin
 [:383] Using AssetProjectMode:PublicMode
 [:132] first package version 175924
 [:1712] create task job Thread count:3
 [:44] create BackStageJob count :2
-[:147] SetThreadNameCompatible Modern API 8972 [Job]TaskQueue-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 8972 [Job]TaskQueue-JobTask-0
-[:147] SetThreadNameCompatible Modern API 8676 [Job]BackStageJob-JobTask-1
-[:168] SetThreadNameCompatible 8972 [Job]TaskQueue-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 8676 [Job]BackStageJob-JobTask-1
-[:147] SetThreadNameCompatible Modern API 2848 [Job]BackStageJob-JobTask-0
-[:147] SetThreadNameCompatible Modern API 6752 [Job]TaskQueue-JobTask-2
-[:147] SetThreadNameCompatible Modern API 7476 [Job]TaskQueue-JobTask-1
-[:152] SetThreadNameCompatible Modern API found 6752 [Job]TaskQueue-JobTask-2
-[:152] SetThreadNameCompatible Modern API found 7476 [Job]TaskQueue-JobTask-1
-[:168] SetThreadNameCompatible 6752 [Job]TaskQueue-JobTask-2
-[:168] SetThreadNameCompatible 7476 [Job]TaskQueue-JobTask-1
-[:168] SetThreadNameCompatible 8676 [Job]BackStageJob-JobTask-1
-[:152] SetThreadNameCompatible Modern API found 2848 [Job]BackStageJob-JobTask-0
-[:168] SetThreadNameCompatible 2848 [Job]BackStageJob-JobTask-0
-[:147] SetThreadNameCompatible Modern API 7796 AsyncFileReadThreaded
-[:152] SetThreadNameCompatible Modern API found 7796 AsyncFileReadThreaded
-[:168] SetThreadNameCompatible 7796 AsyncFileReadThreaded
+[:147] SetThreadNameCompatible Modern API 7412 [Job]TaskQueue-JobTask-0
+[:152] SetThreadNameCompatible Modern API found 7412 [Job]TaskQueue-JobTask-0
+[:147] SetThreadNameCompatible Modern API 8320 [Job]TaskQueue-JobTask-1
+[:168] SetThreadNameCompatible 7412 [Job]TaskQueue-JobTask-0
+[:147] SetThreadNameCompatible Modern API 4148 [Job]TaskQueue-JobTask-2
+[:152] SetThreadNameCompatible Modern API found 8320 [Job]TaskQueue-JobTask-1
+[:147] SetThreadNameCompatible Modern API 2976 [Job]BackStageJob-JobTask-1
+[:152] SetThreadNameCompatible Modern API found 4148 [Job]TaskQueue-JobTask-2
+[:152] SetThreadNameCompatible Modern API found 2976 [Job]BackStageJob-JobTask-1
+[:168] SetThreadNameCompatible 4148 [Job]TaskQueue-JobTask-2
+[:168] SetThreadNameCompatible 8320 [Job]TaskQueue-JobTask-1
+[:168] SetThreadNameCompatible 2976 [Job]BackStageJob-JobTask-1
+[:147] SetThreadNameCompatible Modern API 9152 [Job]BackStageJob-JobTask-0
+[:152] SetThreadNameCompatible Modern API found 9152 [Job]BackStageJob-JobTask-0
+[:168] SetThreadNameCompatible 9152 [Job]BackStageJob-JobTask-0
+[:147] SetThreadNameCompatible Modern API 4584 AsyncFileReadThreaded
+[:152] SetThreadNameCompatible Modern API found 4584 AsyncFileReadThreaded
+[:168] SetThreadNameCompatible 4584 AsyncFileReadThreaded
 GPU :
     vendor:   (null)
     video RAM:     4095 MB
     renderer: Microsoft Basic Render Driver  [ID=0x8c]
     version:  Direct3D 11.0 [level 11.1]
-[:147] SetThreadNameCompatible Modern API 7784 MiniRenderThread
-[:152] SetThreadNameCompatible Modern API found 7784 MiniRenderThread
-[:168] SetThreadNameCompatible 7784 MiniRenderThread
+[:147] SetThreadNameCompatible Modern API 3240 MiniRenderThread
+[:152] SetThreadNameCompatible Modern API found 3240 MiniRenderThread
+[:168] SetThreadNameCompatible 3240 MiniRenderThread
 [:258] ShaderCache::Initialize platform:d3d11
 [:82] EffectShaderPipelineMap.bin size is 57488 hash is 3084801835
 [:799] PLATFORM_IOS || PLATFORM_ANDROID 平台不支�?GPM功能 ClientApp::AppInit
-[:805] GameApp::AppInit() costs 0.853889s , engine version:6.2.0.8:12
+[:805] GameApp::AppInit() costs 0.751213s , engine version:6.2.0.8:12
 [:808] ENABLE_MEMORY_MANAGER == 1
 [:813] Screen,width:1024.000000,heihgt:720.000000
 [:880] ClientApp::AppInit end
-[:147] SetThreadNameCompatible Modern API 8412 HttpReportThread
-[:152] SetThreadNameCompatible Modern API found 8412 HttpReportThread
-[:168] SetThreadNameCompatible 8412 HttpReportThread
+[:147] SetThreadNameCompatible Modern API 6444 HttpReportThread
+[:152] SetThreadNameCompatible Modern API found 6444 HttpReportThread
+[:168] SetThreadNameCompatible 6444 HttpReportThread
 [:303] screen size=1024x720, padding=0. rect=(0.000000,0.000000 - 1024.000000,720.000000)
 [:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
 [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
@@ -29262,11 +29262,11 @@ GPU :
 [:144] DeviceInfo>
 OperatingSystem:Windows 8  (6.2.9200) 64bit
 DeviceModel:
-CPUModel:Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+CPUModel:AMD EPYC 9V74 80-Core Processor                
 ProcessorCount:4
-ProcessorFrequencyMHz:2794
+ProcessorFrequencyMHz:2596
 PhysicalProcessorCount:2
-FreeMemoryMB:13064
+FreeMemoryMB:12915
 PhysicalMemoryMB:16378
 GraphicsDeviceID:140
 GraphicsDeviceName:Microsoft Basic Render Driver
@@ -29279,12 +29279,4 @@ GraphicsMultiThreaded:1
 
 [:82] EffectShaderPipelineMap.bin size is 81040 hash is 2212456310
 [:828] log level:2
-[11:34:15 866] [:838] [Memory] Total: 16378M, Used VM: 377M, Free: 13077M
-[11:34:17 985] [:161] director:onWinSize width:1024,height:720,safeArea.GetLeft():0.000000,safeArea.GetTop():0.000000,safeArea.GetWidth():1024.000000,safeArea.GetHeight():720.000000
-[11:34:17 985] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
-[11:34:18 15] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
-[11:34:18 43] [:934] GetSettingQualityValueByDevice() DeviceModel:
-[11:34:18 43] [:987] GetDeviceQuality ResultLevel>0
-[11:34:19 599] [:10183] csvdef/utf8/WikiConfig.csv loading failed
-[11:34:19 905] [@F:/minichina/AssetRuntime/CommonResource/Assets/../Script/sandboxengine/gametick/GameLoadingSystemLaunch.lua:89] LoadStage_Done	1453
-[11:34:19 920] [:137] MainMenuStage beginGame1
+[13:19:56 598] [:838] [Memory] Total: 16378M, Used VM: 377M, Free: 12910M
