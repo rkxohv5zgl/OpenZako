@@ -1,0 +1,24 @@
+[2026-12-31 11:26:52] working dir: D:\a\OpenZako\OpenZako\game
+[2026-12-31 11:26:52] exe: D:\a\OpenZako\OpenZako\game\MiniGameApp.exe
+[2026-12-31 11:26:52] env: Microsoft Windows NT 10.0.26100.0 / user runneradmin / session 
+[2026-12-31 11:26:52] started pid=3560, args=parenthwnd=0&baseinfo=YWNjb3VudD1NTldQQyZvcGVuc3RyaW5nPSZhcGlpZD0xMTA*, waiting 60 s
+[2026-12-31 11:27:52] process still running, pid=3560
+[2026-12-31 11:27:52] --- matching processes ---
+[2026-12-31 11:27:52] 
+  Id ProcessName StartTime
+  -- ----------- ---------
+3560 MiniGameApp 12/31/2026 11:26:52 AM
+
+
+[2026-12-31 11:27:52] --- game dir log files ---
+[2026-12-31 11:27:52] 
+FullName                                              Length LastWriteTime
+--------                                              ------ -------------
+D:\a\OpenZako\OpenZako\game\PC4399SDK_RES\LICENSE.txt    577 4/7/2026 12:45:40 PM
+D:\a\OpenZako\OpenZako\game\CEF-LICENSE.txt             1662 12/21/2026 5:25:38 AM
+
+
+[2026-12-31 11:27:53] screenshot saved
+[2026-12-31 11:27:53] stopping process
+[2026-12-31 11:27:53] SUCCESS: The process with PID 3560 (child process of PID 3716) has been terminated.
+
