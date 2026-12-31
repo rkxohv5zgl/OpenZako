@@ -8,7 +8,7 @@
 .github/workflows/launch.yml   工作流
 scripts/prepare.ps1            下载 + 校验 + 解压 + 替换 DLL
 scripts/launch.ps1             带参数启动 + 收集日志/截图
-dll/MiniGameAppBase.dll        干净 loader（83,174 字节）
+dll/MiniGameAppBase.dll        干净 loader（忠实版，88,757 字节）
 src/clean_loader.c             干净 loader 源码
 src/clean_loader.def           导出表（Entry @1 NONAME）
 launcher/launcher.c            自写启动器源码
@@ -27,11 +27,15 @@ make clean      # 清理产物
 
 工具链：`i686-w64-mingw32-gcc`（mingw-w64，32 位）。
 
-## 干净 loader
+## 干净 loader（忠实版）
 
 - `src/clean_loader.c` → `i686-w64-mingw32-gcc -shared -O2 -o MiniGameAppBase.dll clean_loader.c clean_loader.def`
-- 加载同目录 `libiworld.dll`，按 **序号 4173** 取入口（`ttHRnhbN71NODmuH`，RVA `0x759420`），再按 `(hInstance, NULL, lpCmdLine, nCmdShow)` 调用。
-- 为什么用序号：`libiworld.dll` 的导出名表**没有排序**，`GetProcAddress` 按名字二分查找会失败；真实宿主是按哈希查导出。按序号取才稳。
+- 复刻原壳交还宿主前的三件事：
+  1. 把宿主 `.text`（RVA `0x1000`）的压缩段换成解压后的 `0xE00` 字节（内嵌在源码里，等价于壳的 LZMA 解压）
+  2. 解析宿主原始 IAT：8 个 DLL、40 个导入，写进 `E+0x2000..0x20C0`
+  3. 跳到宿主原始入口 `E+0x125C`（CRT → WinMain → `[0x4020B8]` → libiworld）
+- `libiworld.dll` 的导出名表**没有排序**，`GetProcAddress` 按名字二分查找会失败；那一项按**序号 4173** 取（`ttHRnhbN71NODmuH`，RVA `0x759420`）。
+- 上一版（83,174 字节）是直接调 libiworld 入口；这一版是忠实版（88,757 字节）。
 
 ## 自写启动器
 
