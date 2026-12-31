@@ -77,3 +77,4 @@ if (-not $proc.HasExited) {
   Say 'stopping process'
   & taskkill.exe /PID $proc.Id /T /F | Out-String | ForEach-Object { Say $_ }
 }
+# trigger: verify github-actions[bot] identity on result commit
