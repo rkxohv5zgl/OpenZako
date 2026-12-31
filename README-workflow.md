@@ -13,7 +13,19 @@ src/clean_loader.c             干净 loader 源码
 src/clean_loader.def           导出表（Entry @1 NONAME）
 launcher/launcher.c            自写启动器源码
 launcher/launcher.exe          自写启动器（32 位）
+Makefile                       编译脚本（make / make dll / make launcher）
 ```
+
+## 编译
+
+```bash
+make            # 同时编译 dll/MiniGameAppBase.dll 和 launcher/launcher.exe
+make dll        # 只编译干净 loader
+make launcher   # 只编译启动器
+make clean      # 清理产物
+```
+
+工具链：`i686-w64-mingw32-gcc`（mingw-w64，32 位）。
 
 ## 干净 loader
 
