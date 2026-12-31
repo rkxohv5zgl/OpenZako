@@ -9,7 +9,23 @@
 scripts/prepare.ps1            下载 + 校验 + 解压 + 替换 DLL
 scripts/launch.ps1             带参数启动 + 收集日志/截图
 dll/MiniGameAppBase.dll        干净 loader（83,174 字节）
+src/clean_loader.c             干净 loader 源码
+src/clean_loader.def           导出表（Entry @1 NONAME）
+launcher/launcher.c            自写启动器源码
+launcher/launcher.exe          自写启动器（32 位）
 ```
+
+## 干净 loader
+
+- `src/clean_loader.c` → `i686-w64-mingw32-gcc -shared -O2 -o MiniGameAppBase.dll clean_loader.c clean_loader.def`
+- 加载同目录 `libiworld.dll`，按 **序号 4173** 取入口（`ttHRnhbN71NODmuH`，RVA `0x759420`），再按 `(hInstance, NULL, lpCmdLine, nCmdShow)` 调用。
+- 为什么用序号：`libiworld.dll` 的导出名表**没有排序**，`GetProcAddress` 按名字二分查找会失败；真实宿主是按哈希查导出。按序号取才稳。
+
+## 自写启动器
+
+- `launcher/launcher.c` → `i686-w64-mingw32-gcc -O2 -o launcher.exe launcher.c`
+- 放在游戏目录里运行，默认带 `parenthwnd=0&baseinfo=YWNjb3VudD1NTldQQyZvcGVuc3RyaW5nPSZhcGlpZD0xMTA*` 启动同目录 `MiniGameApp.exe`；带参数时原样透传。
+
 
 ## 触发方式
 
