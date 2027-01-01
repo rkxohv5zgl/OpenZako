@@ -43,6 +43,15 @@ Say '--- game dir logs ---'
 Get-ChildItem $gameDir -Filter *.log -ErrorAction SilentlyContinue |
   Select-Object Name, Length, LastWriteTime | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
 
+foreach ($lf in @('Launch.log', 'GameApp.log')) {
+  $src = Join-Path $gameDir $lf
+  if (Test-Path $src) {
+    Copy-Item $src (Join-Path $outDir ("launcher_" + $lf)) -Force
+    Say "--- $lf (tail) ---"
+    Get-Content $src -Tail 25 | ForEach-Object { Say $_ }
+  }
+}
+
 try {
   Add-Type -AssemblyName System.Windows.Forms
   Add-Type -AssemblyName System.Drawing
