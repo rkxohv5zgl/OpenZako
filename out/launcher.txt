@@ -1095,3 +1095,136 @@ Launch.log    37374 1/1/2027 7:54:32 AM
 [2027-01-01 07:54:33] [07:54:27 928] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
 [2027-01-01 07:54:33] launcher screenshot saved
 [2027-01-01 07:54:33] stopping processes
+[2027-01-01 07:57:02] skipcheck.txt: minigameappbase.dll
+
+[2027-01-01 07:57:02] start.mnw sha256: 9b32575e33b9ca3e329d5539f7878b7d4649346f8cdb4c1785c726a7793eaff7
+[2027-01-01 07:57:02] running harness (start.mnw GameStart -> ReGameStart -> MsgHandle loop)
+[2027-01-01 07:57:09] harness exit=0
+[2027-01-01 07:57:09] --- harness stdout ---
+[2027-01-01 07:57:09] GameStart -> 1
+[2027-01-01 07:57:09] ReGameStart sent
+[2027-01-01 07:57:09] MiniGameApp appeared after 4781 ms (iworldpc=1)
+[2027-01-01 07:57:09] iworldpc=1 MiniGameApp=1
+[2027-01-01 07:57:09] ok
+[2027-01-01 07:57:09] ok
+[2027-01-01 07:57:09] ok
+[2027-01-01 07:57:09] ok
+[2027-01-01 07:57:09] ok
+[2027-01-01 07:57:09] ok
+[2027-01-01 07:57:09] --- harness stderr ---
+[2027-01-01 07:57:09] * Hostname was NOT found in DNS cache
+[2027-01-01 07:57:09] * Adding handle: conn: 0x14d5200
+[2027-01-01 07:57:09] * Adding handle: send: 0
+[2027-01-01 07:57:09] * Adding handle: recv: 0
+[2027-01-01 07:57:09] * Curl_addHandleToPipeline: length: 1
+[2027-01-01 07:57:09] * - Conn 3 (0x14d5200) send_pipe: 1, recv_pipe: 0
+[2027-01-01 07:57:09] *   Trying 43.168.117.39...
+[2027-01-01 07:57:09] * Connected to mdownload.mini1.cn (43.168.117.39) port 80 (#3)
+[2027-01-01 07:57:10] > GET /zhengshibeta6416212-12-29/serverBQ64.zip?version=2034 HTTP/1.1
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] Range: bytes=0-
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] Host: mdownload.mini1.cn
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] Accept: */*
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < HTTP/1.1 206 Partial Content
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Last-Modified: Tue, 29 Dec 2026 08:43:56 GMT
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Etag: "6b3372cc-1616"
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] * Server nginx/1.10.2 is not blacklisted
+[2027-01-01 07:57:10] < Server: nginx/1.10.2
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Date: Tue, 29 Dec 2026 10:11:47 GMT
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Content-Type: application/zip
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Content-Range: bytes 0-5653/5654
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Content-Length: 5654
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Connection: keep-alive
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < Access-Control-Allow-Origin: *
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < EO-LOG-UUID: 14718240267333194823
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < EO-Cache-Status: HIT
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] < 
+[2027-01-01 07:57:10] 
+[2027-01-01 07:57:10] * Connection #3 to host mdownload.mini1.cn left intact
+[2027-01-01 07:57:10] --- processes ---
+[2027-01-01 07:57:10] 
+  Id ProcessName StartTime
+  -- ----------- ---------
+6512 iworldpc    1/1/2027 7:57:06 AM
+2848 MiniGameApp 1/1/2027 7:57:08 AM
+
+
+[2027-01-01 07:57:10] --- game dir logs ---
+[2027-01-01 07:57:10] 
+Name        Length LastWriteTime
+----        ------ -------------
+GameApp.log      0 1/1/2027 7:57:09 AM
+Launch.log   39981 1/1/2027 7:57:08 AM
+
+
+[2027-01-01 07:57:10] --- Launch.log (tail) ---
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 07:57:10] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 1
+[2027-01-01 07:57:10] TryOpenLiveProcessByName matched live MiniGameApp.exe pid=2848
+[2027-01-01 07:57:10] Now tracking MiniGameApp.exe pid=2848 for launcher exit detection
+[2027-01-01 07:57:10] _GameStop begin: session=1, pid=2240, tid=5884, loadProcess=0x01487328, hwndMain=0x00050084
+[2027-01-01 07:57:10] --- GameApp.log (tail) ---
+[2027-01-01 07:57:10] [:152] SetThreadNameCompatible Modern API found 5236 AsyncFileReadThreaded
+[2027-01-01 07:57:10] [:168] SetThreadNameCompatible 5236 AsyncFileReadThreaded
+[2027-01-01 07:57:10] GPU :
+[2027-01-01 07:57:10]     vendor:   (null)
+[2027-01-01 07:57:10]     video RAM:     4095 MB
+[2027-01-01 07:57:10]     renderer: Microsoft Basic Render Driver  [ID=0x8c]
+[2027-01-01 07:57:10]     version:  Direct3D 11.0 [level 11.1]
+[2027-01-01 07:57:11] [:147] SetThreadNameCompatible Modern API 6120 MiniRenderThread
+[2027-01-01 07:57:11] [:152] SetThreadNameCompatible Modern API found 6120 MiniRenderThread
+[2027-01-01 07:57:11] [:168] SetThreadNameCompatible 6120 MiniRenderThread
+[2027-01-01 07:57:11] [:258] ShaderCache::Initialize platform:d3d11
+[2027-01-01 07:57:11] [:82] EffectShaderPipelineMap.bin size is 57488 hash is 3084801835
+[2027-01-01 07:57:11] [:799] PLATFORM_IOS || PLATFORM_ANDROID 平台不支�?GPM功能 ClientApp::AppInit
+[2027-01-01 07:57:11] [:805] GameApp::AppInit() costs 0.251760s , engine version:6.2.0.8:12
+[2027-01-01 07:57:11] [:808] ENABLE_MEMORY_MANAGER == 1
+[2027-01-01 07:57:11] [:813] Screen,width:1024.000000,heihgt:720.000000
+[2027-01-01 07:57:11] [:880] ClientApp::AppInit end
+[2027-01-01 07:57:11] [:147] SetThreadNameCompatible Modern API 6956 HttpReportThread
+[2027-01-01 07:57:11] [:152] SetThreadNameCompatible Modern API found 6956 HttpReportThread
+[2027-01-01 07:57:11] [:168] SetThreadNameCompatible 6956 HttpReportThread
+[2027-01-01 07:57:11] [:303] screen size=1024x720, padding=0. rect=(0.000000,0.000000 - 1024.000000,720.000000)
+[2027-01-01 07:57:11] [:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
+[2027-01-01 07:57:11] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
+[2027-01-01 07:57:11] [:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
+[2027-01-01 07:57:11] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
+[2027-01-01 07:57:11] launcher screenshot saved
+[2027-01-01 07:57:11] stopping processes
