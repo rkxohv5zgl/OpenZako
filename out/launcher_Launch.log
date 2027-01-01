@@ -1,6 +1,6 @@
-STARTLOAD_TRACE_VERSION=2026-05-15-02, session=1, pid=3992, tid=3500
-_GameStart begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, previousLoadProcess=0x00000000, pszParam=
-_GameStart host window snapshot: session=1, pid=3992, tid=3500, hwndMain=0x000801DA, IsWindow=1, IsWindowVisible=0
+STARTLOAD_TRACE_VERSION=2026-05-15-02, session=1, pid=6432, tid=5708
+_GameStart begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, previousLoadProcess=0x00000000, pszParam=
+_GameStart host window snapshot: session=1, pid=6432, tid=5708, hwndMain=0x00020174, IsWindow=1, IsWindowVisible=0
 CleanupStaleIWorldPcProcess begin
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
 No running process matched MiniGameApp.exe
@@ -25,9 +25,9 @@ CollectProcessIdsByName finished for MicroMiniNew.exe, match count: 1
 Checking for local update file: MicroMini_new.exe
 Local update file not found, proceeding with normal update check
 [64BitTrace] GetServerVerStatus::Start Is64Bit=1, ConfigKey=SERVERVER_FILENAME_URL_BQ64, DefaultZip=serverBQ64.zip, ResBaseUrl=http://mdownload.mini1.cn/zhengshibeta6416212-12-29/, ResZipName=serverBQ64.zip, LocalCurVerKey=CurVer64, LocalCurVer=1.0.0.0
-[Step 1] download szSerververFileName: http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=8487
-BeginWithCleanup download file:serverBQ64.zip.tmp url:http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=8487
-_GameStart end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88, LoadProcess::Create returned 1, hwndMain=0x000801DA, cmd=
+[Step 1] download szSerververFileName: http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=8973
+BeginWithCleanup download file:serverBQ64.zip.tmp url:http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=8973
+_GameStart end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520, LoadProcess::Create returned 1, hwndMain=0x00020174, cmd=
 [64BitTrace] GetServerVerStatus::OnUpdateStatus download finished, Is64Bit=1, LocalZip=serverBQ64.zip, DatFile=serverver64.dat
 [64BitTrace] Server dat extracted=1, DatFile=serverver64.dat
 [Step 2] unzip serverBQ64.zip: success
@@ -47,524 +47,481 @@ FirstPatchBQCRC32: 1790705113
 FirstPatchBQVer: 3.2.7.1
 FirstPatchBQVer: 3.2.7.1
 [64BitTrace] PatchList init result=1, Is64Bit=1, DatFile=serverver64.dat, PatchCount=1
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2524, wParam=93283200, lParam=1, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2524, loadProcess=0x0587AA88
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2524, wParam=91584528, lParam=1, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2524, loadProcess=0x00A8C520
 Starting game file check
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=4, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995136, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995744, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=2, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995136, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11993160, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=4, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11993160, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995744, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=4, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995744, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995136, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=6, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11993160, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995744, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995136, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989512, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990120, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=4, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991488, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991944, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991792, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988144, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992552, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=4, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988752, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992552, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989664, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=7, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989056, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991792, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988144, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990880, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989208, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988296, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992096, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=3, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990120, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990880, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989512, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=6, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990424, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992096, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992552, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990880, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991944, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=20, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990424, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990120, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991640, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991488, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989512, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989664, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989208, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992096, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992248, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990880, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991792, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988600, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991944, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992552, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988144, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988752, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988296, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988904, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989056, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991792, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=2, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988144, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992552, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=2, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991488, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=3, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991944, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990120, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988600, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=2, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990120, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=3, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989208, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992248, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992096, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=5, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988904, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990880, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988144, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991792, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=2, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988144, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992096, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=11, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989512, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990120, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988600, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991792, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990880, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992248, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991488, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11989056, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988296, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988752, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=4, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992552, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988600, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988144, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992096, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=1, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11988904, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-[Step 3] download szSerververFileName: http://mdownload.mini1.cn/zhengshibeta6416212-12-29/maindata/1bdf1301bd5501aaed7fbc5fc2419041?version=8497
-BeginWithCleanup download file:miniworld.ico.tmp url:http://mdownload.mini1.cn/zhengshibeta6416212-12-29/maindata/1bdf1301bd5501aaed7fbc5fc2419041?version=8497
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=3, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995136, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995744, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=3, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995136, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=4, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994376, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11993160, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995744, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=8, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995592, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994376, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11994984, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995136, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11995744, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11993160, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990120, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991944, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-_MsgHandle begin: session=1, pid=3992, tid=3500, hWndParent=0x000801DA, pendingMsgCount=3, loadProcess=0x0587AA88, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11990424, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11991184, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
-_MsgHandle dispatching msg: session=1, pid=3992, tid=3500, code=2525, wParam=11992248, lParam=0, loadProcess=0x0587AA88
-_MsgHandle before CheckForStart: session=1, loadProcess=0x0587AA88
-_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x0587AA88
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=4, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=2, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=2, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=3, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=4, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=4, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=5, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909712, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=3, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909408, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909560, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910168, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=6, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910776, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11908952, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910016, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909712, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909104, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910624, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=9, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911384, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910928, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911232, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11908952, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910320, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911080, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911688, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911536, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909864, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=3, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911232, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910776, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11908952, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=23, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910016, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910168, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909408, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909560, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11908952, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909104, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910320, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910472, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910624, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909712, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909256, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911536, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910776, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910928, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909864, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911080, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911232, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911384, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911688, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911840, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=5, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910016, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911080, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=4, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910928, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911080, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910776, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911536, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=2, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910624, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911840, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=1, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910928, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=4, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909408, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910472, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910168, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910624, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=2, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911536, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910624, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=2, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909712, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11908952, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=11, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911080, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911840, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910624, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909408, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909104, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909256, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909560, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909712, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910928, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910168, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909864, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=5, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911840, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911232, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911080, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909104, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909408, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+[Step 3] download szSerververFileName: http://mdownload.mini1.cn/zhengshibeta6416212-12-29/maindata/1bdf1301bd5501aaed7fbc5fc2419041?version=8980
+BeginWithCleanup download file:miniworld.ico.tmp url:http://mdownload.mini1.cn/zhengshibeta6416212-12-29/maindata/1bdf1301bd5501aaed7fbc5fc2419041?version=8980
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=6, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11903936, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11904544, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11906216, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905000, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11905304, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909560, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=4, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909560, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911840, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911688, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909712, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=2, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911080, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11911384, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
+_MsgHandle begin: session=1, pid=6432, tid=5708, hWndParent=0x00020174, pendingMsgCount=8, loadProcess=0x00A8C520, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910016, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909712, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910168, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909408, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910472, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11909864, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11908952, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
+_MsgHandle dispatching msg: session=1, pid=6432, tid=5708, code=2525, wParam=11910928, lParam=0, loadProcess=0x00A8C520
+_MsgHandle before CheckForStart: session=1, loadProcess=0x00A8C520
+_MsgHandle before WindowProc: session=1, msg=2525, loadProcess=0x00A8C520
 [Step 4] start game
 [Step 5] start game ok
-Tracked launcher process handle pid=7968 after ShellExecuteEx
+Tracked launcher process handle pid=6980 after ShellExecuteEx
 [Step 6] updateend
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-_MsgHandle end: session=1, pid=3992, tid=3500, loadProcess=0x0587AA88
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
-CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+_MsgHandle end: session=1, pid=6432, tid=5708, loadProcess=0x00A8C520
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
@@ -657,5 +614,5 @@ CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 1
-TryOpenLiveProcessByName matched live MiniGameApp.exe pid=1484
-Now tracking MiniGameApp.exe pid=1484 for launcher exit detection
+TryOpenLiveProcessByName matched live MiniGameApp.exe pid=9032
+Now tracking MiniGameApp.exe pid=9032 for launcher exit detection
