@@ -78,3 +78,5 @@ try {
 Say 'stopping processes'
 Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|harness' } |
   ForEach-Object { & taskkill.exe /PID $_.Id /T /F | Out-Null }
+
+exit 0
