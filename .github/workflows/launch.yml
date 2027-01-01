@@ -6,6 +6,7 @@ on:
     paths:
       - 'scripts/**'
       - 'dll/**'
+      - 'launcher-test/**'
       - '.github/workflows/launch.yml'
 
 permissions:
