@@ -46,6 +46,11 @@ while (((Get-Date) - $t0).TotalSeconds -lt 150) {
 if ($found) { Say "MiniGameApp appeared after $([int]((Get-Date) - $t0).TotalSeconds) s" }
 else { Say 'MiniGameApp not seen in 150s' }
 
+if ($found) {
+  Say 'waiting 45s for the game window to finish loading'
+  Start-Sleep -Seconds 45
+}
+
 Say '--- processes ---'
 Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|harness|ACE' } |
   Select-Object Id, ProcessName, StartTime | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
