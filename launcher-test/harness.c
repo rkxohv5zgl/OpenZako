@@ -96,8 +96,8 @@ int main(int argc, char **argv)
             DispatchMessageA(&msg);
         }
         MsgHandle(hwnd);
-        if (count_proc("iworldpc.exe") > 0 || count_proc("MiniGameApp.exe") > 0) {
-            printf("game process appeared after %lu ms\n", GetTickCount() - t0);
+        if (count_proc("MiniGameApp.exe") > 0) {
+            printf("MiniGameApp appeared after %lu ms (iworldpc=%d)\n", GetTickCount() - t0, count_proc("iworldpc.exe"));
             fflush(stdout);
             break;
         }

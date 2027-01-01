@@ -44,6 +44,17 @@ make clean      # 清理产物
 - 放在游戏目录里运行，默认带 `parenthwnd=0&baseinfo=YWNjb3VudD1NTldQQyZvcGVuc3RyaW5nPSZhcGlpZD0xMTA*` 启动同目录 `MiniGameApp.exe`；带参数时原样透传。
 
 
+## skipcheck.txt（跳过检查的文件名）
+
+`start.mnw` 的补丁会在本地 MD5 比较处插入一段 stub（新节 `.code2`，VA `0x100FE000`）：
+
+- 先调用原比较函数 `0x100035A0`，相等就照常通过
+- 不相等时读工作目录下的 `skipcheck.txt`，每行一个文件名（大小写不敏感，可写路径或 basename）
+- 命中则把结果当"相等"（跳过该项检查），未命中走原来的下载流程
+- 补丁同时清掉 `DYNAMICBASE`，因为 stub 用绝对地址
+
+CI 里 `skipcheck.txt` 写的是 `minigameappbase.dll`；64 位路由需要 `md5filesdata64.dat`，测试脚本用 32 位清单复制了一份。
+
 ## 启动器链测试（start.mnw）
 
 `launcher-test/` 里是自写的 harness 和打过补丁的 `start.mnw`：
