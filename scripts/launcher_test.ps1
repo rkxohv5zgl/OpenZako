@@ -59,6 +59,15 @@ Say '--- window titles ---'
 Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|ACE|AntiCheat' } |
   ForEach-Object { try { Say ("{0} {1} [{2}]" -f $_.Id, $_.ProcessName, $_.MainWindowTitle) } catch { } }
 
+Say '--- lua hook markers ---'
+foreach ($mf in @('luahook.txt', 'luahook2.txt', 'lua_inject.txt')) {
+  $mp = Join-Path $gameDir $mf
+  if (Test-Path $mp) {
+    Copy-Item $mp (Join-Path $outDir $mf) -Force
+    Say ("{0}: {1}" -f $mf, ((Get-Content $mp -Raw) -replace "`r?`n", ' '))
+  } else { Say "${mf}: missing" }
+}
+
 Say '--- game dir logs ---'
 Get-ChildItem $gameDir -Filter *.log -ErrorAction SilentlyContinue |
   Select-Object Name, Length, LastWriteTime | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
