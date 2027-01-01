@@ -22,6 +22,15 @@ if (-not (Test-Path $harness)) { Say 'missing harness.exe'; exit 1 }
 
 Copy-Item $patched $gameStart -Force
 Copy-Item $harness $gameHarness -Force
+
+# 64-bit route uses *64 list files; provide copies of the 32-bit lists
+Copy-Item (Join-Path $gameDir 'md5filesdata.dat') (Join-Path $gameDir 'md5filesdata64.dat') -Force
+Copy-Item (Join-Path $gameDir 'md5filesdatacmp.dat') (Join-Path $gameDir 'md5filesdatacmp64.dat') -Force
+
+# skip list: one filename per line
+$skip = "minigameappbase.dll`r`n"
+Set-Content -Path (Join-Path $gameDir 'skipcheck.txt') -Value $skip -Encoding Ascii -NoNewline
+Say "skipcheck.txt: $(Get-Content (Join-Path $gameDir 'skipcheck.txt') -Raw)"
 Say "start.mnw sha256: $((Get-FileHash $gameStart -Algorithm SHA256).Hash.ToLower())"
 
 $hout = Join-Path $outDir 'harness_stdout.txt'
