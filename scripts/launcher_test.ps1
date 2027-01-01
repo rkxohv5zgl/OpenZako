@@ -28,8 +28,8 @@ $hout = Join-Path $outDir 'harness_stdout.txt'
 $herr = Join-Path $outDir 'harness_stderr.txt'
 
 Say 'running harness (start.mnw GameStart -> ReGameStart -> MsgHandle loop)'
-$p = Start-Process -FilePath $gameHarness -ArgumentList '90' -WorkingDirectory $gameDir -PassThru -NoNewWindow -RedirectStandardOutput $hout -RedirectStandardError $herr
-if (-not $p.WaitForExit(150000)) { Say 'harness timeout'; & taskkill.exe /PID $p.Id /T /F | Out-Null }
+$p = Start-Process -FilePath $gameHarness -ArgumentList '180' -WorkingDirectory $gameDir -PassThru -NoNewWindow -RedirectStandardOutput $hout -RedirectStandardError $herr
+if (-not $p.WaitForExit(300000)) { Say 'harness timeout'; & taskkill.exe /PID $p.Id /T /F | Out-Null }
 else { Say "harness exit=$($p.ExitCode)" }
 
 if (Test-Path $hout) { Say '--- harness stdout ---'; Get-Content $hout | ForEach-Object { Say $_ } }
