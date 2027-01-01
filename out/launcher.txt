@@ -194,3 +194,127 @@ Launch.log     4411 1/1/2027 3:52:18 AM
 [2027-01-01 03:52:19] [03:50:47 192] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
 [2027-01-01 03:52:19] launcher screenshot saved
 [2027-01-01 03:52:19] stopping processes
+[2027-01-01 03:54:47] start.mnw sha256: 58bcac5bea47891f6049c5b4b6562726827c8c2d783df8c99860fdb7359c7df4
+[2027-01-01 03:54:47] running harness (start.mnw GameStart -> ReGameStart -> MsgHandle loop)
+[2027-01-01 03:57:49] harness exit=0
+[2027-01-01 03:57:49] --- harness stdout ---
+[2027-01-01 03:57:49] GameStart -> 1
+[2027-01-01 03:57:49] ReGameStart sent
+[2027-01-01 03:57:49] iworldpc=0 MiniGameApp=0
+[2027-01-01 03:57:49] ok
+[2027-01-01 03:57:49] ok
+[2027-01-01 03:57:49] ok
+[2027-01-01 03:57:49] ok
+[2027-01-01 03:57:49] ok
+[2027-01-01 03:57:49] ok
+[2027-01-01 03:57:49] --- harness stderr ---
+[2027-01-01 03:57:49] * Hostname was NOT found in DNS cache
+[2027-01-01 03:57:49] * Adding handle: conn: 0xc9a190
+[2027-01-01 03:57:49] * Adding handle: send: 0
+[2027-01-01 03:57:49] * Adding handle: recv: 0
+[2027-01-01 03:57:49] * Curl_addHandleToPipeline: length: 1
+[2027-01-01 03:57:49] * - Conn 3 (0xc9a190) send_pipe: 1, recv_pipe: 0
+[2027-01-01 03:57:49] *   Trying 43.168.117.39...
+[2027-01-01 03:57:49] * Connected to mdownload.mini1.cn (43.168.117.39) port 80 (#3)
+[2027-01-01 03:57:49] > GET /zhengshibeta6416212-12-29/serverBQ64.zip?version=20108 HTTP/1.1
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] Range: bytes=0-
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] Host: mdownload.mini1.cn
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] Accept: */*
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < HTTP/1.1 206 Partial Content
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Last-Modified: Tue, 29 Dec 2026 08:43:56 GMT
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Etag: "6b3372cc-1616"
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] * Server nginx/1.10.2 is not blacklisted
+[2027-01-01 03:57:49] < Server: nginx/1.10.2
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Date: Tue, 29 Dec 2026 10:11:47 GMT
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Content-Type: application/zip
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Content-Range: bytes 0-5653/5654
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Content-Length: 5654
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Connection: keep-alive
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < Access-Control-Allow-Origin: *
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < EO-LOG-UUID: 2917659161360734875
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < EO-Cache-Status: HIT
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] < 
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] * Connection #3 to host mdownload.mini1.cn left intact
+[2027-01-01 03:57:49] --- processes ---
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] --- game dir logs ---
+[2027-01-01 03:57:49] 
+Name         Length LastWriteTime
+----         ------ -------------
+GameApp.log 1908971 1/1/2027 3:54:45 AM
+Launch.log     4411 1/1/2027 3:57:49 AM
+
+
+[2027-01-01 03:57:49] --- Launch.log (tail) ---
+[2027-01-01 03:57:49] [64BitTrace] Server dat extracted=1, DatFile=serverver64.dat
+[2027-01-01 03:57:49] [Step 2] unzip serverBQ64.zip: success
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init enter, Is64Bit=1, ServerDat=serverver64.dat
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init before libCreate, Is64Bit=1
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init libCreate ok, Is64Bit=1
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init before LoadResScript, ServerDat=serverver64.dat
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init LoadResScript ok, ServerDat=serverver64.dat
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init GetResObjectRoot ok, ServerDat=serverver64.dat
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init Is64Bit=1, ServerDat=serverver64.dat, LocalFirstPatchKey=FIRST_PATCH_BQ64, LocalFirstPatch=, LocalFirstPatchCRC32=0, LocalFirstPatchStatus=0, ServerCurVer=3.2.7.1
+[2027-01-01 03:57:49] [64BitTrace] PatchList::Init server first patch fields, Is64Bit=1, ServerFirstPatch=firstpatch64-3.2.7.1.7z, ServerFirstPatchCRC32=1790705113, ServerFirstPatchVer=3.2.7.1
+[2027-01-01 03:57:49] Reading server config: szServerFirstPatchBQ=FIRST_PATCH_BQ, strFirst_Patch_Bq=firstpatch64-3.2.7.1.7z, Is64Bit=1
+[2027-01-01 03:57:49] FirstPatch: firstpatch64-3.2.7.1.7z
+[2027-01-01 03:57:49] FirstPatchStatus: 0
+[2027-01-01 03:57:49] FirstPatchBQ: firstpatch64-3.2.7.1.7z
+[2027-01-01 03:57:49] FirstPatchBQCRC32: 1790705113
+[2027-01-01 03:57:49] FirstPatchBQVer: 3.2.7.1
+[2027-01-01 03:57:49] FirstPatchBQVer: 3.2.7.1
+[2027-01-01 03:57:49] [64BitTrace] PatchList init result=1, Is64Bit=1, DatFile=serverver64.dat, PatchCount=1
+[2027-01-01 03:57:49] _MsgHandle begin: session=1, pid=7676, tid=5576, hWndParent=0x00040160, pendingMsgCount=1, loadProcess=0x00C42978, startupFailed=0
+[2027-01-01 03:57:49] _MsgHandle dispatching msg: session=1, pid=7676, tid=5576, code=2524, wParam=13252168, lParam=1, loadProcess=0x00C42978
+[2027-01-01 03:57:49] _MsgHandle before CheckForStart: session=1, loadProcess=0x00C42978
+[2027-01-01 03:57:49] _MsgHandle before WindowProc: session=1, msg=2524, loadProcess=0x00C42978
+[2027-01-01 03:57:49] Starting game file check
+[2027-01-01 03:57:49] _MsgHandle end: session=1, pid=7676, tid=5576, loadProcess=0x00C42978
+[2027-01-01 03:57:49] _GameStop begin: session=1, pid=7676, tid=5576, loadProcess=0x00C42978, hwndMain=0x00040160
+[2027-01-01 03:57:49] --- GameApp.log (tail) ---
+[2027-01-01 03:57:49] PhysicalMemoryMB:16378
+[2027-01-01 03:57:49] GraphicsDeviceID:140
+[2027-01-01 03:57:49] GraphicsDeviceName:Microsoft Basic Render Driver
+[2027-01-01 03:57:49] GraphicsDeviceType:2
+[2027-01-01 03:57:49] GraphicsDeviceVendor:Microsoft
+[2027-01-01 03:57:49] GraphicsDeviceVendorID:5140
+[2027-01-01 03:57:49] GraphicsDeviceVersion:Direct3D 11.0 [level 11.1]
+[2027-01-01 03:57:49] GraphicsMemorySize:4095
+[2027-01-01 03:57:49] GraphicsMultiThreaded:1
+[2027-01-01 03:57:49] 
+[2027-01-01 03:57:49] [:82] EffectShaderPipelineMap.bin size is 81040 hash is 2212456310
+[2027-01-01 03:57:49] [:828] log level:2
+[2027-01-01 03:57:49] [03:54:41 96] [:838] [Memory] Total: 16378M, Used VM: 378M, Free: 13318M
+[2027-01-01 03:57:49] [03:54:42 896] [:161] director:onWinSize width:1024,height:720,safeArea.GetLeft():0.000000,safeArea.GetTop():0.000000,safeArea.GetWidth():1024.000000,safeArea.GetHeight():720.000000
+[2027-01-01 03:57:49] [03:54:42 896] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
+[2027-01-01 03:57:49] [03:54:42 923] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
+[2027-01-01 03:57:49] [03:54:42 951] [:934] GetSettingQualityValueByDevice() DeviceModel:
+[2027-01-01 03:57:49] [03:54:42 951] [:987] GetDeviceQuality ResultLevel>0
+[2027-01-01 03:57:49] [03:54:44 172] [:10183] csvdef/utf8/WikiConfig.csv loading failed
+[2027-01-01 03:57:49] [03:54:44 402] [@F:/minichina/AssetRuntime/CommonResource/Assets/../Script/sandboxengine/gametick/GameLoadingSystemLaunch.lua:89] LoadStage_Done	1384
+[2027-01-01 03:57:49] [03:54:44 418] [:137] MainMenuStage beginGame1
+[2027-01-01 03:57:49] [03:54:44 499] [:147] SetThreadNameCompatible Modern API 4392 UpDownloadManager
+[2027-01-01 03:57:49] [03:54:44 499] [:152] SetThreadNameCompatible Modern API found 4392 UpDownloadManager
+[2027-01-01 03:57:49] [03:54:44 499] [:168] SetThreadNameCompatible 4392 UpDownloadManager
+[2027-01-01 03:57:49] [03:54:45 790] [@F:/minichina/AssetRuntime/Assets/../Script/miniui/module/commonComp/ToolsBase.lua:129] DCZ:314
+[2027-01-01 03:57:49] launcher screenshot saved
+[2027-01-01 03:57:49] stopping processes
