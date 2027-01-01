@@ -5,42 +5,18 @@
 [:132] first package version 175924
 [:1712] create task job Thread count:3
 [:44] create BackStageJob count :2
-[:147] SetThreadNameCompatible Modern API 2472 [Job]TaskQueue-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 2472 [Job]TaskQueue-JobTask-0
-[:147] SetThreadNameCompatible Modern API 3644 [Job]TaskQueue-JobTask-1
-[:168] SetThreadNameCompatible 2472 [Job]TaskQueue-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 3644 [Job]TaskQueue-JobTask-1
-[:168] SetThreadNameCompatible 3644 [Job]TaskQueue-JobTask-1
-[:147] SetThreadNameCompatible Modern API 5824 [Job]TaskQueue-JobTask-2
-[:152] SetThreadNameCompatible Modern API found 5824 [Job]TaskQueue-JobTask-2
-[:168] SetThreadNameCompatible 5824 [Job]TaskQueue-JobTask-2
-[:147] SetThreadNameCompatible Modern API 1928 [Job]BackStageJob-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 1928 [Job]BackStageJob-JobTask-0
-[:147] SetThreadNameCompatible Modern API 6828 [Job]BackStageJob-JobTask-1
-[:168] SetThreadNameCompatible 1928 [Job]BackStageJob-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 6828 [Job]BackStageJob-JobTask-1
-[:168] SetThreadNameCompatible 6828 [Job]BackStageJob-JobTask-1
-[:147] SetThreadNameCompatible Modern API 7352 AsyncFileReadThreaded
-[:152] SetThreadNameCompatible Modern API found 7352 AsyncFileReadThreaded
-[:168] SetThreadNameCompatible 7352 AsyncFileReadThreaded
-GPU :
-    vendor:   (null)
-    video RAM:     4095 MB
-    renderer: Microsoft Basic Render Driver  [ID=0x8c]
-    version:  Direct3D 11.0 [level 11.1]
-[:147] SetThreadNameCompatible Modern API 3052 MiniRenderThread
-[:152] SetThreadNameCompatible Modern API found 3052 MiniRenderThread
-[:168] SetThreadNameCompatible 3052 MiniRenderThread
-[:258] ShaderCache::Initialize platform:d3d11
-[:82] EffectShaderPipelineMap.bin size is 57488 hash is 3084801835
-[:799] PLATFORM_IOS || PLATFORM_ANDROID 平台不支�?GPM功能 ClientApp::AppInit
-[:805] GameApp::AppInit() costs 0.205457s , engine version:6.2.0.8:12
-[:808] ENABLE_MEMORY_MANAGER == 1
-[:813] Screen,width:1024.000000,heihgt:720.000000
-[:880] ClientApp::AppInit end
-[:147] SetThreadNameCompatible Modern API 1020 HttpReportThread
-[:152] SetThreadNameCompatible Modern API found 1020 HttpReportThread
-[:168] SetThreadNameCompatible 1020 HttpReportThread
-[:303] screen size=1024x720, padding=0. rect=(0.000000,0.000000 - 1024.000000,720.000000)
-[:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
-[:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
+[:147] SetThreadNameCompatible Modern API 1732 [Job]TaskQueue-JobTask-0
+[:147] SetThreadNameCompatible Modern API 1972 [Job]TaskQueue-JobTask-2
+[:152] SetThreadNameCompatible Modern API found 1732 [Job]TaskQueue-JobTask-0
+[:152] SetThreadNameCompatible Modern API found 1972 [Job]TaskQueue-JobTask-2
+[:147] SetThreadNameCompatible Modern API 7296 [Job]TaskQueue-JobTask-1
+[:168] SetThreadNameCompatible 1732 [Job]TaskQueue-JobTask-0
+[:168] SetThreadNameCompatible 1972 [Job]TaskQueue-JobTask-2
+[:152] SetThreadNameCompatible Modern API found 7296 [Job]TaskQueue-JobTask-1
+[:168] SetThreadNameCompatible 7296 [Job]TaskQueue-JobTask-1
+[:147] SetThreadNameCompatible Modern API 1728 [Job]BackStageJob-JobTask-1
+[:152] SetThreadNameCompatible Modern API found 1728 [Job]BackStageJob-JobTask-1
+[:168] SetThreadNameCompatible 1728 [Job]BackStageJob-JobTask-1
+[:147] SetThreadNameCompatible Modern API 5696 [Job]BackStageJob-JobTask-0
+[:152] SetThreadNameCompatible Modern API found 5696 [Job]BackStageJob-JobTask-0
+[:168] SetThreadNameCompatible 5696 [Job]BackStageJob-JobTask-0

@@ -5,42 +5,42 @@
 [:132] first package version 175924
 [:1712] create task job Thread count:3
 [:44] create BackStageJob count :2
-[:147] SetThreadNameCompatible Modern API 2568 [Job]TaskQueue-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 2568 [Job]TaskQueue-JobTask-0
-[:147] SetThreadNameCompatible Modern API 5340 [Job]TaskQueue-JobTask-1
-[:152] SetThreadNameCompatible Modern API found 5340 [Job]TaskQueue-JobTask-1
-[:168] SetThreadNameCompatible 2568 [Job]TaskQueue-JobTask-0
-[:168] SetThreadNameCompatible 5340 [Job]TaskQueue-JobTask-1
-[:147] SetThreadNameCompatible Modern API 5628 [Job]TaskQueue-JobTask-2
-[:147] SetThreadNameCompatible Modern API 3060 [Job]BackStageJob-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 5628 [Job]TaskQueue-JobTask-2
-[:168] SetThreadNameCompatible 5628 [Job]TaskQueue-JobTask-2
-[:152] SetThreadNameCompatible Modern API found 3060 [Job]BackStageJob-JobTask-0
-[:168] SetThreadNameCompatible 3060 [Job]BackStageJob-JobTask-0
-[:147] SetThreadNameCompatible Modern API 6104 [Job]BackStageJob-JobTask-1
-[:152] SetThreadNameCompatible Modern API found 6104 [Job]BackStageJob-JobTask-1
-[:168] SetThreadNameCompatible 6104 [Job]BackStageJob-JobTask-1
-[:147] SetThreadNameCompatible Modern API 6436 AsyncFileReadThreaded
-[:152] SetThreadNameCompatible Modern API found 6436 AsyncFileReadThreaded
-[:168] SetThreadNameCompatible 6436 AsyncFileReadThreaded
+[:147] SetThreadNameCompatible Modern API 4256 [Job]TaskQueue-JobTask-0
+[:152] SetThreadNameCompatible Modern API found 4256 [Job]TaskQueue-JobTask-0
+[:168] SetThreadNameCompatible 4256 [Job]TaskQueue-JobTask-0
+[:147] SetThreadNameCompatible Modern API 4948 [Job]BackStageJob-JobTask-0
+[:152] SetThreadNameCompatible Modern API found 4948 [Job]BackStageJob-JobTask-0
+[:147] SetThreadNameCompatible Modern API 644 [Job]TaskQueue-JobTask-2
+[:152] SetThreadNameCompatible Modern API found 644 [Job]TaskQueue-JobTask-2
+[:168] SetThreadNameCompatible 644 [Job]TaskQueue-JobTask-2
+[:147] SetThreadNameCompatible Modern API 1060 [Job]TaskQueue-JobTask-1
+[:168] SetThreadNameCompatible 4948 [Job]BackStageJob-JobTask-0
+[:152] SetThreadNameCompatible Modern API found 1060 [Job]TaskQueue-JobTask-1
+[:147] SetThreadNameCompatible Modern API 3636 [Job]BackStageJob-JobTask-1
+[:168] SetThreadNameCompatible 1060 [Job]TaskQueue-JobTask-1
+[:152] SetThreadNameCompatible Modern API found 3636 [Job]BackStageJob-JobTask-1
+[:168] SetThreadNameCompatible 3636 [Job]BackStageJob-JobTask-1
+[:147] SetThreadNameCompatible Modern API 9144 AsyncFileReadThreaded
+[:152] SetThreadNameCompatible Modern API found 9144 AsyncFileReadThreaded
+[:168] SetThreadNameCompatible 9144 AsyncFileReadThreaded
 GPU :
     vendor:   (null)
     video RAM:     4095 MB
     renderer: Microsoft Basic Render Driver  [ID=0x8c]
     version:  Direct3D 11.0 [level 11.1]
-[:147] SetThreadNameCompatible Modern API 8312 MiniRenderThread
-[:152] SetThreadNameCompatible Modern API found 8312 MiniRenderThread
-[:168] SetThreadNameCompatible 8312 MiniRenderThread
+[:147] SetThreadNameCompatible Modern API 9148 MiniRenderThread
+[:152] SetThreadNameCompatible Modern API found 9148 MiniRenderThread
+[:168] SetThreadNameCompatible 9148 MiniRenderThread
 [:258] ShaderCache::Initialize platform:d3d11
 [:82] EffectShaderPipelineMap.bin size is 57488 hash is 3084801835
 [:799] PLATFORM_IOS || PLATFORM_ANDROID 平台不支�?GPM功能 ClientApp::AppInit
-[:805] GameApp::AppInit() costs 1.029832s , engine version:6.2.0.8:12
+[:805] GameApp::AppInit() costs 1.394386s , engine version:6.2.0.8:12
 [:808] ENABLE_MEMORY_MANAGER == 1
 [:813] Screen,width:1024.000000,heihgt:720.000000
 [:880] ClientApp::AppInit end
-[:147] SetThreadNameCompatible Modern API 7992 HttpReportThread
-[:152] SetThreadNameCompatible Modern API found 7992 HttpReportThread
-[:168] SetThreadNameCompatible 7992 HttpReportThread
+[:147] SetThreadNameCompatible Modern API 6900 HttpReportThread
+[:152] SetThreadNameCompatible Modern API found 6900 HttpReportThread
+[:168] SetThreadNameCompatible 6900 HttpReportThread
 [:303] screen size=1024x720, padding=0. rect=(0.000000,0.000000 - 1024.000000,720.000000)
 [:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
 [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
@@ -49,9 +49,9 @@ GPU :
 [:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
 [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
 [:237] [basehotfix]UpdateServiceBase::requestConfig request:https://mwu-api-pre.mini1.cn/app_update/check_app_ver?app_ver=81408&channel=110&env=0&os_type=1&token=f2ed1210e1b9c10ad11278c5ed1ddb75&uin=0
-[:147] SetThreadNameCompatible Modern API 3676 HttpTaskThread
-[:152] SetThreadNameCompatible Modern API found 3676 HttpTaskThread
-[:168] SetThreadNameCompatible 3676 HttpTaskThread
+[:147] SetThreadNameCompatible Modern API 3908 HttpTaskThread
+[:152] SetThreadNameCompatible Modern API found 3908 HttpTaskThread
+[:168] SetThreadNameCompatible 3908 HttpTaskThread
 [:292] [AppUpdate]ColdUpdate.OnColdUpdateRequestFinish response:{"code":0,"msg":"ok","data":{}}
 [:433] [basehotfix]UpdateServiceBase::onRequestFinish response:{"code":0,"msg":"ok","data":{}}
 [:237] [basehotfix]UpdateServiceBase::requestConfig request:https://mwu-api-pre.mini1.cn/patch/app_update/v2/check?app_ver=81408&channel=110&check_type=1&env=0&os_type=1&pkgs=WwoJewoJCSJwYXRjaF92ZXIiOiAtMSwKCQkicGtnX3R5cGUiOiAiY29tbW9uX3JlcyIsCgkJInBrZ192ZXIiOiAtMSAKCX0sCgl7CgkJInBhdGNoX3ZlciI6IC0xLAoJCSJwa2dfdHlwZSI6ICJjb3JlX3JlcyIsCgkJInBrZ192ZXIiOiAtMSAKCX0sCgl7CgkJInBhdGNoX3ZlciI6IC0xLAoJCSJwa2dfdHlwZSI6ICJkeF9yZXMiLAoJCSJwa2dfdmVyIjogLTEgCgl9LAoJewoJCSJwYXRjaF92ZXIiOiAtMSwKCQkicGtnX3R5cGUiOiAiZ2FtZV9zY3JpcHQiLAoJCSJwa2dfdmVyIjogLTEgCgl9LAoJewoJCSJwYXRjaF92ZXIiOiAtMSwKCQkicGtnX3R5cGUiOiAiZ2FtZV9zY3JpcHQzMiIsCgkJInBrZ192ZXIiOiAtMSAKCX0gCl0gCg==&token=31eb55ecb371aa02939441c0f40e13ca&uin=0
@@ -28832,463 +28832,3 @@ GPU :
 [:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
 [:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
 [:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:806] PackageAssetArchive AddFileInto AppendDataNoData failed!
-[:463] LoadPkgFile C:/Users/runneradmin/AppData/Roaming/miniworddata110/pkg_assets/patch_dx_res.pkg is not exist
-[:1294] [basehotfix] pkg:dx_res.pkg,version:base(178421) patch(0)
-[:1226] [basehotfix] not suport pkg:game_script.pkg,version:0
-[:1294] [basehotfix] pkg:game_script32.pkg,version:base(175924) patch(178421)
-[:1294] [basehotfix] pkg:core_res.pkg,version:base(175924) patch(178421)
-[:1294] [basehotfix] pkg:common_res.pkg,version:base(175924) patch(178421)
-[:559] GameConfiguration::LoadConfiguration devices/Default_GameConfiguration.json success
-[:144] DeviceInfo>
-OperatingSystem:Windows 8  (6.2.9200) 64bit
-DeviceModel:
-CPUModel:INTEL(R) XEON(R) PLATINUM 8573C
-ProcessorCount:4
-ProcessorFrequencyMHz:2300
-PhysicalProcessorCount:2
-FreeMemoryMB:13415
-PhysicalMemoryMB:16378
-GraphicsDeviceID:140
-GraphicsDeviceName:Microsoft Basic Render Driver
-GraphicsDeviceType:2
-GraphicsDeviceVendor:Microsoft
-GraphicsDeviceVendorID:5140
-GraphicsDeviceVersion:Direct3D 11.0 [level 11.1]
-GraphicsMemorySize:4095
-GraphicsMultiThreaded:1
-
-[:82] EffectShaderPipelineMap.bin size is 81040 hash is 2212456310
-[:828] log level:2
-[08:00:47 990] [:838] [Memory] Total: 16378M, Used VM: 377M, Free: 13411M
-[08:00:49 740] [:161] director:onWinSize width:1024,height:720,safeArea.GetLeft():0.000000,safeArea.GetTop():0.000000,safeArea.GetWidth():1024.000000,safeArea.GetHeight():720.000000
-[08:00:49 740] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
-[08:00:49 766] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
-[08:00:49 793] [:934] GetSettingQualityValueByDevice() DeviceModel:
-[08:00:49 793] [:987] GetDeviceQuality ResultLevel>0
-[08:00:49 971] [:147] SetThreadNameCompatible Modern API 2900 UpDownloadManager
-[08:00:49 971] [:152] SetThreadNameCompatible Modern API found 2900 UpDownloadManager
-[08:00:49 971] [:168] SetThreadNameCompatible 2900 UpDownloadManager
-[08:00:50 940] [:10183] csvdef/utf8/WikiConfig.csv loading failed
-[08:00:51 174] [@F:/minichina/AssetRuntime/CommonResource/Assets/../Script/sandboxengine/gametick/GameLoadingSystemLaunch.lua:89] LoadStage_Done	1299
-[08:00:51 191] [:137] MainMenuStage beginGame1

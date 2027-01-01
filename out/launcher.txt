@@ -1362,3 +1362,71 @@ Launch.log   40018 1/1/2027 8:00:59 AM
 [2027-01-01 08:01:01] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
 [2027-01-01 08:01:01] launcher screenshot saved
 [2027-01-01 08:01:01] stopping processes
+[2027-01-01 08:29:54] copying micro client files into game dir
+[2027-01-01 08:29:54] skipcheck.txt: minigameappbase.dll
+
+[2027-01-01 08:29:54] start.mnw sha256: 9b32575e33b9ca3e329d5539f7878b7d4649346f8cdb4c1785c726a7793eaff7
+[2027-01-01 08:29:54] running MicroMiniNew.exe
+[2027-01-01 08:29:54] MicroMiniNew pid=3992
+[2027-01-01 08:30:06] MiniGameApp appeared after 12 s
+[2027-01-01 08:30:06] --- processes ---
+[2027-01-01 08:30:06] 
+  Id ProcessName  StartTime
+  -- -----------  ---------
+7968 iworldpc     1/1/2027 8:30:03 AM
+3992 MicroMiniNew 1/1/2027 8:29:54 AM
+1484 MiniGameApp  1/1/2027 8:30:05 AM
+
+
+[2027-01-01 08:30:06] --- game dir logs ---
+[2027-01-01 08:30:06] 
+Name         Length LastWriteTime
+----         ------ -------------
+GameApp.log 1906712 1/1/2027 8:29:52 AM
+Launch.log        0 1/1/2027 8:29:57 AM
+
+
+[2027-01-01 08:30:06] --- Launch.log (tail) ---
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+[2027-01-01 08:30:06] CollectProcessIdsByName finished for MiniGameApp.exe, match count: 1
+[2027-01-01 08:30:06] TryOpenLiveProcessByName matched live MiniGameApp.exe pid=1484
+[2027-01-01 08:30:06] Now tracking MiniGameApp.exe pid=1484 for launcher exit detection
+[2027-01-01 08:30:06] --- GameApp.log (tail) ---
+[2027-01-01 08:30:06] [:540] SystemInfo ComputerName = runnervm8z2it, UserName = runneradmin
+[2027-01-01 08:30:06] [:383] Using AssetProjectMode:PublicMode
+[2027-01-01 08:30:06] [:132] first package version 175924
+[2027-01-01 08:30:06] [:1712] create task job Thread count:3
+[2027-01-01 08:30:06] [:44] create BackStageJob count :2
+[2027-01-01 08:30:06] [:147] SetThreadNameCompatible Modern API 1732 [Job]TaskQueue-JobTask-0
+[2027-01-01 08:30:06] [:147] SetThreadNameCompatible Modern API 1972 [Job]TaskQueue-JobTask-2
+[2027-01-01 08:30:06] [:152] SetThreadNameCompatible Modern API found 1732 [Job]TaskQueue-JobTask-0
+[2027-01-01 08:30:06] [:152] SetThreadNameCompatible Modern API found 1972 [Job]TaskQueue-JobTask-2
+[2027-01-01 08:30:06] [:147] SetThreadNameCompatible Modern API 7296 [Job]TaskQueue-JobTask-1
+[2027-01-01 08:30:06] [:168] SetThreadNameCompatible 1732 [Job]TaskQueue-JobTask-0
+[2027-01-01 08:30:06] [:168] SetThreadNameCompatible 1972 [Job]TaskQueue-JobTask-2
+[2027-01-01 08:30:06] [:152] SetThreadNameCompatible Modern API found 7296 [Job]TaskQueue-JobTask-1
+[2027-01-01 08:30:06] [:168] SetThreadNameCompatible 7296 [Job]TaskQueue-JobTask-1
+[2027-01-01 08:30:06] [:147] SetThreadNameCompatible Modern API 1728 [Job]BackStageJob-JobTask-1
+[2027-01-01 08:30:06] [:152] SetThreadNameCompatible Modern API found 1728 [Job]BackStageJob-JobTask-1
+[2027-01-01 08:30:06] [:168] SetThreadNameCompatible 1728 [Job]BackStageJob-JobTask-1
+[2027-01-01 08:30:06] [:147] SetThreadNameCompatible Modern API 5696 [Job]BackStageJob-JobTask-0
+[2027-01-01 08:30:06] [:152] SetThreadNameCompatible Modern API found 5696 [Job]BackStageJob-JobTask-0
+[2027-01-01 08:30:06] [:168] SetThreadNameCompatible 5696 [Job]BackStageJob-JobTask-0
+[2027-01-01 08:30:06] launcher screenshot saved
+[2027-01-01 08:30:06] stopping processes
