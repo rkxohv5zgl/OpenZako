@@ -55,9 +55,6 @@ Say '--- processes ---'
 Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|harness|ACE|AntiCheat' } |
   Select-Object Id, ProcessName, StartTime | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
 
-Say '--- window titles ---'
-Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|ACE|AntiCheat' } |
-  ForEach-Object { try { Say ("{0} {1} [{2}]" -f $_.Id, $_.ProcessName, $_.MainWindowTitle) } catch { } }
 
 Say '--- lua hook markers ---'
 foreach ($mf in @('luahook.txt', 'luahook2.txt', 'lua_inject.txt')) {
