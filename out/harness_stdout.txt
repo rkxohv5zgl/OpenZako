@@ -1,2 +1,14 @@
 GameStart -> 1
 ReGameStart sent
+iworldpc=0 MiniGameApp=0
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok

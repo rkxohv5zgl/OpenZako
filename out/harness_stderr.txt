@@ -1,12 +1,12 @@
 * Hostname was NOT found in DNS cache
-* Adding handle: conn: 0x1013d60
+* Adding handle: conn: 0xe4e5b8
 * Adding handle: send: 0
 * Adding handle: recv: 0
 * Curl_addHandleToPipeline: length: 1
-* - Conn 3 (0x1013d60) send_pipe: 1, recv_pipe: 0
-*   Trying 43.146.23.131...
-* Connected to mdownload.mini1.cn (43.146.23.131) port 80 (#3)
-> GET /zhengshibeta6416212-12-29/serverBQ64.zip?version=31696 HTTP/1.1
+* - Conn 3 (0xe4e5b8) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.100.60...
+* Connected to mdownload.mini1.cn (43.146.100.60) port 80 (#3)
+> GET /zhengshibeta6416212-12-29/serverBQ64.zip?version=45 HTTP/1.1
 Range: bytes=0-
 Host: mdownload.mini1.cn
 Accept: */*
@@ -22,7 +22,177 @@ Accept: */*
 < Content-Length: 5654
 < Connection: keep-alive
 < Access-Control-Allow-Origin: *
-< EO-LOG-UUID: 15496353141665274820
+< EO-LOG-UUID: 1132137151355004040
 < EO-Cache-Status: HIT
 < 
 * Connection #3 to host mdownload.mini1.cn left intact
+* Hostname was NOT found in DNS cache
+* Adding handle: conn: 0xec58d0
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 6 (0xec58d0) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.100.60...
+* Connected to mdownload.mini1.cn (43.146.100.60) port 80 (#6)
+> GET /zhengshibeta6416212-12-29/maindata/f2f71609bc83da28f79121a70b772f2e?version=55 HTTP/1.1
+Range: bytes=0-
+Host: mdownload.mini1.cn
+Accept: */*
+
+< HTTP/1.1 206 Partial Content
+< Last-Modified: Tue, 29 Dec 2026 08:38:38 GMT
+< Etag: "6b33718e-140580"
+* Server nginx/1.10.2 is not blacklisted
+< Server: nginx/1.10.2
+< Date: Tue, 29 Dec 2026 10:14:48 GMT
+< Content-Type: application/vnd.android.package-archive
+< Content-Range: bytes 0-1312127/1312128
+< Content-Length: 1312128
+< Connection: keep-alive
+< Access-Control-Allow-Origin: *
+< EO-LOG-UUID: 1532520848863805573
+< EO-Cache-Status: HIT
+< 
+* Connection #6 to host mdownload.mini1.cn left intact
+* Hostname was NOT found in DNS cache
+* Adding handle: conn: 0xec58d0
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 8 (0xec58d0) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.100.60...
+* Connected to mdownload.mini1.cn (43.146.100.60) port 80 (#8)
+> GET /zhengshibeta6416212-12-29/maindata/f2f71609bc83da28f79121a70b772f2e?version=55 HTTP/1.1
+Range: bytes=0-
+Host: mdownload.mini1.cn
+Accept: */*
+
+< HTTP/1.1 206 Partial Content
+< Last-Modified: Tue, 29 Dec 2026 08:38:38 GMT
+< Etag: "6b33718e-140580"
+* Server nginx/1.10.2 is not blacklisted
+< Server: nginx/1.10.2
+< Date: Tue, 29 Dec 2026 10:14:48 GMT
+< Content-Type: application/vnd.android.package-archive
+< Content-Range: bytes 0-1312127/1312128
+< Content-Length: 1312128
+< Connection: keep-alive
+< Access-Control-Allow-Origin: *
+< EO-LOG-UUID: 6299914524932324888
+< EO-Cache-Status: HIT
+< 
+* Connection #8 to host mdownload.mini1.cn left intact
+* Hostname was NOT found in DNS cache
+* Adding handle: conn: 0xe6b670
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 10 (0xe6b670) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.100.60...
+* Connected to mdownload.mini1.cn (43.146.100.60) port 80 (#10)
+> GET /zhengshibeta6416212-12-29/maindata/f2f71609bc83da28f79121a70b772f2e?version=55 HTTP/1.1
+Range: bytes=0-
+Host: mdownload.mini1.cn
+Accept: */*
+
+< HTTP/1.1 206 Partial Content
+< Last-Modified: Tue, 29 Dec 2026 08:38:38 GMT
+< Etag: "6b33718e-140580"
+* Server nginx/1.10.2 is not blacklisted
+< Server: nginx/1.10.2
+< Date: Tue, 29 Dec 2026 10:14:48 GMT
+< Content-Type: application/vnd.android.package-archive
+< Content-Range: bytes 0-1312127/1312128
+< Content-Length: 1312128
+< Connection: keep-alive
+< Access-Control-Allow-Origin: *
+< EO-LOG-UUID: 10867723480077048783
+< EO-Cache-Status: HIT
+< 
+* Recv failure: Winsock library not initialised
+* Closing connection 10
+* Hostname was NOT found in DNS cache
+* Adding handle: conn: 0xe6b670
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 14 (0xe6b670) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.100.60...
+* Connected to mdownload.mini1.cn (43.146.100.60) port 80 (#14)
+> GET /zhengshibeta6416212-12-29/maindata/f2f71609bc83da28f79121a70b772f2e?version=71 HTTP/1.1
+Range: bytes=0-
+Host: mdownload.mini1.cn
+Accept: */*
+
+< HTTP/1.1 206 Partial Content
+< Last-Modified: Tue, 29 Dec 2026 08:38:38 GMT
+< Etag: "6b33718e-140580"
+* Server nginx/1.10.2 is not blacklisted
+< Server: nginx/1.10.2
+< Date: Tue, 29 Dec 2026 10:14:48 GMT
+< Content-Type: application/vnd.android.package-archive
+< Content-Range: bytes 0-1312127/1312128
+< Content-Length: 1312128
+< Connection: keep-alive
+< Access-Control-Allow-Origin: *
+< EO-LOG-UUID: 15958724400971576649
+< EO-Cache-Status: HIT
+< 
+* Connection #14 to host mdownload.mini1.cn left intact
+* Hostname was NOT found in DNS cache
+* Adding handle: conn: 0xe6bb58
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 16 (0xe6bb58) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.100.60...
+* Connected to mdownload.mini1.cn (43.146.100.60) port 80 (#16)
+> GET /zhengshibeta6416212-12-29/maindata/f2f71609bc83da28f79121a70b772f2e?version=71 HTTP/1.1
+Range: bytes=0-
+Host: mdownload.mini1.cn
+Accept: */*
+
+< HTTP/1.1 206 Partial Content
+< Last-Modified: Tue, 29 Dec 2026 08:38:38 GMT
+< Etag: "6b33718e-140580"
+* Server nginx/1.10.2 is not blacklisted
+< Server: nginx/1.10.2
+< Date: Tue, 29 Dec 2026 10:14:48 GMT
+< Content-Type: application/vnd.android.package-archive
+< Content-Range: bytes 0-1312127/1312128
+< Content-Length: 1312128
+< Connection: keep-alive
+< Access-Control-Allow-Origin: *
+< EO-LOG-UUID: 11530671928865535480
+< EO-Cache-Status: HIT
+< 
+* Recv failure: Winsock library not initialised
+* Closing connection 16
+* Hostname was NOT found in DNS cache
+* Adding handle: conn: 0xe80070
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 17 (0xe80070) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.100.60...
+* Connected to mdownload.mini1.cn (43.146.100.60) port 80 (#17)
+> GET /zhengshibeta6416212-12-29/maindata/f2f71609bc83da28f79121a70b772f2e?version=71 HTTP/1.1
+Range: bytes=0-
+Host: mdownload.mini1.cn
+Accept: */*
+
+< HTTP/1.1 206 Partial Content
+< Last-Modified: Tue, 29 Dec 2026 08:38:38 GMT
+< Etag: "6b33718e-140580"
+* Server nginx/1.10.2 is not blacklisted
+< Server: nginx/1.10.2
+< Date: Tue, 29 Dec 2026 10:14:48 GMT
+< Content-Type: application/vnd.android.package-archive
+< Content-Range: bytes 0-1312127/1312128
+< Content-Length: 1312128
+< Connection: keep-alive
+< Access-Control-Allow-Origin: *
+< EO-LOG-UUID: 10765861044856340467
+< EO-Cache-Status: HIT
+< 
+* Connection #17 to host mdownload.mini1.cn left intact
