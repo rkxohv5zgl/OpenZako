@@ -44,6 +44,14 @@ make clean      # 清理产物
 - 放在游戏目录里运行，默认带 `parenthwnd=0&baseinfo=YWNjb3VudD1NTldQQyZvcGVuc3RyaW5nPSZhcGlpZD0xMTA*` 启动同目录 `MiniGameApp.exe`；带参数时原样透传。
 
 
+## 启动器链测试（start.mnw）
+
+`launcher-test/` 里是自写的 harness 和打过补丁的 `start.mnw`：
+
+- `harness.exe`：`LoadLibrary("start.mnw")` → `GameStart(hwnd, "")` → `ReGameStart("baseinfo=…")` → 循环 `MsgHandle(hwnd)`，等 `iworldpc.exe` / `MiniGameApp.exe` 出现
+- `start.mnw`：在 `0x1002F68A`（本地 MD5 比较）之外，再加 `0x1001685B`（补丁向量非空 → 走更新路径）改 NOP，强制走“无补丁项 → 扫描器”分支
+- 结果写到 `out/launcher.txt`、`out/screen_launcher.png`
+
 ## 触发方式
 
 - **只有 push 触发**：推到 `main` 且改动落在 `scripts/**`、`dll/**`、`.github/workflows/launch.yml` 时运行。
