@@ -1,46 +1,46 @@
 [:517] Write path Package PATH:C:/Users/runneradmin/AppData/Roaming/miniworddata110/
-[:524] SystemInfo CPU = Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz, Cores = 2, Memory = 16378mb
+[:524] SystemInfo CPU = AMD EPYC 7763 64-Core Processor , Cores = 2, Memory = 16378mb
 [:540] SystemInfo ComputerName = runnervm8z2it, UserName = runneradmin
 [:383] Using AssetProjectMode:PublicMode
 [:132] first package version 175924
 [:1712] create task job Thread count:3
+[:147] SetThreadNameCompatible Modern API 3124 [Job]TaskQueue-JobTask-0
 [:44] create BackStageJob count :2
-[:147] SetThreadNameCompatible Modern API 1992 [Job]TaskQueue-JobTask-0
-[:152] SetThreadNameCompatible Modern API found 1992 [Job]TaskQueue-JobTask-0
-[:168] SetThreadNameCompatible 1992 [Job]TaskQueue-JobTask-0
-[:147] SetThreadNameCompatible Modern API 2004 [Job]TaskQueue-JobTask-1
-[:152] SetThreadNameCompatible Modern API found 2004 [Job]TaskQueue-JobTask-1
-[:147] SetThreadNameCompatible Modern API 1980 [Job]TaskQueue-JobTask-2
-[:168] SetThreadNameCompatible 2004 [Job]TaskQueue-JobTask-1
-[:147] SetThreadNameCompatible Modern API 5840 [Job]BackStageJob-JobTask-0
-[:147] SetThreadNameCompatible Modern API 7508 [Job]BackStageJob-JobTask-1
-[:152] SetThreadNameCompatible Modern API found 1980 [Job]TaskQueue-JobTask-2
-[:168] SetThreadNameCompatible 1980 [Job]TaskQueue-JobTask-2
-[:152] SetThreadNameCompatible Modern API found 7508 [Job]BackStageJob-JobTask-1
-[:152] SetThreadNameCompatible Modern API found 5840 [Job]BackStageJob-JobTask-0
-[:168] SetThreadNameCompatible 7508 [Job]BackStageJob-JobTask-1
-[:168] SetThreadNameCompatible 5840 [Job]BackStageJob-JobTask-0
-[:147] SetThreadNameCompatible Modern API 9200 AsyncFileReadThreaded
-[:152] SetThreadNameCompatible Modern API found 9200 AsyncFileReadThreaded
-[:168] SetThreadNameCompatible 9200 AsyncFileReadThreaded
+[:147] SetThreadNameCompatible Modern API 7952 [Job]TaskQueue-JobTask-1
+[:152] SetThreadNameCompatible Modern API found 3124 [Job]TaskQueue-JobTask-0
+[:168] SetThreadNameCompatible 3124 [Job]TaskQueue-JobTask-0
+[:147] SetThreadNameCompatible Modern API 9580 [Job]TaskQueue-JobTask-2
+[:152] SetThreadNameCompatible Modern API found 7952 [Job]TaskQueue-JobTask-1
+[:147] SetThreadNameCompatible Modern API 7940 [Job]BackStageJob-JobTask-0
+[:147] SetThreadNameCompatible Modern API 2720 [Job]BackStageJob-JobTask-1
+[:152] SetThreadNameCompatible Modern API found 9580 [Job]TaskQueue-JobTask-2
+[:168] SetThreadNameCompatible 7952 [Job]TaskQueue-JobTask-1
+[:152] SetThreadNameCompatible Modern API found 7940 [Job]BackStageJob-JobTask-0
+[:168] SetThreadNameCompatible 9580 [Job]TaskQueue-JobTask-2
+[:152] SetThreadNameCompatible Modern API found 2720 [Job]BackStageJob-JobTask-1
+[:168] SetThreadNameCompatible 7940 [Job]BackStageJob-JobTask-0
+[:168] SetThreadNameCompatible 2720 [Job]BackStageJob-JobTask-1
+[:147] SetThreadNameCompatible Modern API 9520 AsyncFileReadThreaded
+[:152] SetThreadNameCompatible Modern API found 9520 AsyncFileReadThreaded
+[:168] SetThreadNameCompatible 9520 AsyncFileReadThreaded
 GPU :
     vendor:   (null)
     video RAM:     4095 MB
     renderer: Microsoft Basic Render Driver  [ID=0x8c]
     version:  Direct3D 11.0 [level 11.1]
-[:147] SetThreadNameCompatible Modern API 3160 MiniRenderThread
-[:152] SetThreadNameCompatible Modern API found 3160 MiniRenderThread
-[:168] SetThreadNameCompatible 3160 MiniRenderThread
+[:147] SetThreadNameCompatible Modern API 4872 MiniRenderThread
+[:152] SetThreadNameCompatible Modern API found 4872 MiniRenderThread
+[:168] SetThreadNameCompatible 4872 MiniRenderThread
 [:258] ShaderCache::Initialize platform:d3d11
 [:82] EffectShaderPipelineMap.bin size is 57488 hash is 3084801835
 [:799] PLATFORM_IOS || PLATFORM_ANDROID 平台不支�?GPM功能 ClientApp::AppInit
-[:805] GameApp::AppInit() costs 0.962319s , engine version:6.2.0.8:12
+[:805] GameApp::AppInit() costs 0.865691s , engine version:6.2.0.8:12
 [:808] ENABLE_MEMORY_MANAGER == 1
 [:813] Screen,width:1024.000000,heihgt:720.000000
 [:880] ClientApp::AppInit end
-[:147] SetThreadNameCompatible Modern API 2124 HttpReportThread
-[:152] SetThreadNameCompatible Modern API found 2124 HttpReportThread
-[:168] SetThreadNameCompatible 2124 HttpReportThread
+[:147] SetThreadNameCompatible Modern API 7644 HttpReportThread
+[:152] SetThreadNameCompatible Modern API found 7644 HttpReportThread
+[:168] SetThreadNameCompatible 7644 HttpReportThread
 [:303] screen size=1024x720, padding=0. rect=(0.000000,0.000000 - 1024.000000,720.000000)
 [:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
 [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
@@ -49,8 +49,9 @@ GPU :
 [:363] [basehotfix] BaseAppUpdateScene::InitLocalLangConfig LangType : 0
 [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
 [:237] [basehotfix]UpdateServiceBase::requestConfig request:https://mwu-api-pre.mini1.cn/app_update/check_app_ver?app_ver=81408&channel=110&env=0&os_type=1&token=f2ed1210e1b9c10ad11278c5ed1ddb75&uin=0
-[:147] SetThreadNameCompatible Modern API 0 HttpTaskThread
-[:152] SetThreadNameCompatible Modern API found 0 HttpTaskThread
+[:147] SetThreadNameCompatible Modern API 7328 HttpTaskThread
+[:152] SetThreadNameCompatible Modern API found 7328 HttpTaskThread
+[:168] SetThreadNameCompatible 7328 HttpTaskThread
 [:292] [AppUpdate]ColdUpdate.OnColdUpdateRequestFinish response:{"code":0,"msg":"ok","data":{}}
 [:433] [basehotfix]UpdateServiceBase::onRequestFinish response:{"code":0,"msg":"ok","data":{}}
 [:237] [basehotfix]UpdateServiceBase::requestConfig request:https://mwu-api-pre.mini1.cn/patch/app_update/v2/check?app_ver=81408&channel=110&check_type=1&env=0&os_type=1&pkgs=WwoJewoJCSJwYXRjaF92ZXIiOiAtMSwKCQkicGtnX3R5cGUiOiAiY29tbW9uX3JlcyIsCgkJInBrZ192ZXIiOiAtMSAKCX0sCgl7CgkJInBhdGNoX3ZlciI6IC0xLAoJCSJwa2dfdHlwZSI6ICJjb3JlX3JlcyIsCgkJInBrZ192ZXIiOiAtMSAKCX0sCgl7CgkJInBhdGNoX3ZlciI6IC0xLAoJCSJwa2dfdHlwZSI6ICJkeF9yZXMiLAoJCSJwa2dfdmVyIjogLTEgCgl9LAoJewoJCSJwYXRjaF92ZXIiOiAtMSwKCQkicGtnX3R5cGUiOiAiZ2FtZV9zY3JpcHQiLAoJCSJwa2dfdmVyIjogLTEgCgl9LAoJewoJCSJwYXRjaF92ZXIiOiAtMSwKCQkicGtnX3R5cGUiOiAiZ2FtZV9zY3JpcHQzMiIsCgkJInBrZ192ZXIiOiAtMSAKCX0gCl0gCg==&token=31eb55ecb371aa02939441c0f40e13ca&uin=0
@@ -29262,11 +29263,11 @@ GPU :
 [:144] DeviceInfo>
 OperatingSystem:Windows 8  (6.2.9200) 64bit
 DeviceModel:
-CPUModel:Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+CPUModel:AMD EPYC 7763 64-Core Processor                
 ProcessorCount:4
-ProcessorFrequencyMHz:2793
+ProcessorFrequencyMHz:2445
 PhysicalProcessorCount:2
-FreeMemoryMB:13322
+FreeMemoryMB:13349
 PhysicalMemoryMB:16378
 GraphicsDeviceID:140
 GraphicsDeviceName:Microsoft Basic Render Driver
@@ -29279,16 +29280,824 @@ GraphicsMultiThreaded:1
 
 [:82] EffectShaderPipelineMap.bin size is 81040 hash is 2212456310
 [:828] log level:2
-[03:54:41 96] [:838] [Memory] Total: 16378M, Used VM: 378M, Free: 13318M
-[03:54:42 896] [:161] director:onWinSize width:1024,height:720,safeArea.GetLeft():0.000000,safeArea.GetTop():0.000000,safeArea.GetWidth():1024.000000,safeArea.GetHeight():720.000000
-[03:54:42 896] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
-[03:54:42 923] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
-[03:54:42 951] [:934] GetSettingQualityValueByDevice() DeviceModel:
-[03:54:42 951] [:987] GetDeviceQuality ResultLevel>0
-[03:54:44 172] [:10183] csvdef/utf8/WikiConfig.csv loading failed
-[03:54:44 402] [@F:/minichina/AssetRuntime/CommonResource/Assets/../Script/sandboxengine/gametick/GameLoadingSystemLaunch.lua:89] LoadStage_Done	1384
-[03:54:44 418] [:137] MainMenuStage beginGame1
-[03:54:44 499] [:147] SetThreadNameCompatible Modern API 4392 UpDownloadManager
-[03:54:44 499] [:152] SetThreadNameCompatible Modern API found 4392 UpDownloadManager
-[03:54:44 499] [:168] SetThreadNameCompatible 4392 UpDownloadManager
-[03:54:45 790] [@F:/minichina/AssetRuntime/Assets/../Script/miniui/module/commonComp/ToolsBase.lua:129] DCZ:314
+[07:36:59 453] [:838] [Memory] Total: 16378M, Used VM: 379M, Free: 13345M
+[07:37:01 189] [:161] director:onWinSize width:1024,height:720,safeArea.GetLeft():0.000000,safeArea.GetTop():0.000000,safeArea.GetWidth():1024.000000,safeArea.GetHeight():720.000000
+[07:37:01 189] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
+[07:37:01 216] [:737] UIRoot OnWinSizeChanged 1280.000000 ,900.000000
+[07:37:01 241] [:934] GetSettingQualityValueByDevice() DeviceModel:
+[07:37:01 242] [:987] GetDeviceQuality ResultLevel>0
+[07:37:02 417] [:10183] csvdef/utf8/WikiConfig.csv loading failed
+[07:37:02 654] [@F:/minichina/AssetRuntime/CommonResource/Assets/../Script/sandboxengine/gametick/GameLoadingSystemLaunch.lua:89] LoadStage_Done	1329
+[07:37:02 670] [:137] MainMenuStage beginGame1
+[07:37:03 65] [:147] SetThreadNameCompatible Modern API 4996 UpDownloadManager
+[07:37:03 65] [:152] SetThreadNameCompatible Modern API found 4996 UpDownloadManager
+[07:37:03 65] [:168] SetThreadNameCompatible 4996 UpDownloadManager
+[07:37:04 76] [@F:/minichina/AssetRuntime/Assets/../Script/miniui/module/commonComp/ToolsBase.lua:129] DCZ:248
+[07:37:04 664] [@F:/minichina/AssetRuntime/CommonResource/Assets/../Script/miniui/module/ugc/UGCCommon.lua:144] ModMgrCheckInitalFinish
+[07:37:04 846] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 847] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 847] [:934] GetSettingQualityValueByDevice() DeviceModel:
+[07:37:04 847] [:987] GetDeviceQuality ResultLevel>0
+[07:37:04 848] [:559] GameConfiguration::LoadConfiguration devices/Default_GameConfiguration_High.json success
+[07:37:04 848] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 848] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 848] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 849] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 849] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 849] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 849] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 849] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 850] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 850] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 850] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 850] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 850] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 851] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 851] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 851] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 851] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 851] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 851] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 851] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 851] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 852] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 852] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 852] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 0
+[07:37:04 852] [:649] GPM enable: close
+[07:37:04 852] [:572] GameConfiguration::SaveConfiguration Custom_GameConfiguration.json
+[07:37:04 880] [:1244] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json
+[07:37:04 880] [:1251] GameConfigMgr::CheckCustomUserConfigIsExist Custom_GameConfiguration.json isExist 1
+[07:37:04 880] [:559] GameConfiguration::LoadConfiguration C:/Users/runneradmin/AppData/Roaming/miniworddata110/UserConfig/Custom_GameConfiguration.json success
+[07:37:04 887] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 892] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 914] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 928] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 942] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 954] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 986] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 986] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:04 986] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 0] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 0] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 0] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 17] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 17] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 17] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 43] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 46] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 46] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 66] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 66] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 66] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 85] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 86] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 86] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 86] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 129] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 129] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 129] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 129] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 267] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 268] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 268] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 268] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 271] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 271] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 271] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 272] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 295] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 295] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 295] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 295] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 315] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 315] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 315] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 315] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 331] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 331] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 331] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 331] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 344] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 344] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 344] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 344] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 357] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 357] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 357] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 357] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 375] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 375] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 375] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 375] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 392] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 392] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 392] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 392] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 403] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 403] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 403] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 403] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 426] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 426] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 426] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 426] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 448] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 448] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 448] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 449] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 465] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 465] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 465] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 465] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 485] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 486] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 486] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 486] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 492] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 492] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 492] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 493] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 516] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 516] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 517] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 517] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 533] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 533] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 535] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 535] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 556] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 556] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 556] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 557] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 576] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 576] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 576] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 576] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 582] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 583] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 583] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 583] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 610] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 610] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 610] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 610] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 621] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 623] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 623] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 623] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 633] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 634] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 634] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 634] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 648] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 648] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 648] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 648] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 667] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 667] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 667] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 667] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 681] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 681] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 681] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 681] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 696] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 696] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 696] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 696] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 712] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 712] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 712] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 712] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 727] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 727] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 727] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 727] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 741] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 741] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 741] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 741] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 755] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 755] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 755] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 755] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 773] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 773] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 773] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 773] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 784] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 784] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 784] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 785] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 815] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 815] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 816] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 816] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 829] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 829] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 829] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 829] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 845] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 845] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 847] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 847] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 860] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 861] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 861] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 861] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 877] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 877] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 877] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 878] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 889] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 889] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 889] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 889] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 902] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 903] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 903] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 903] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 923] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 923] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 923] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 923] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 931] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 931] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 931] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 932] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 947] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 947] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 947] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 947] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 969] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 970] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 970] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 970] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 976] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 976] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 976] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 976] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 994] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 994] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 994] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:05 994] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 10] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 10] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 10] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 11] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 25] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 25] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 25] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 25] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 39] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 39] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 39] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 39] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 53] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 53] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 53] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 53] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 68] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 69] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 69] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 69] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 85] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 98] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 100] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 100] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 100] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 113] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 133] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 133] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 133] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 133] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 144] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 144] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 144] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 144] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 159] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 159] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 159] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 159] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 179] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 180] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 180] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 180] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 191] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 192] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 192] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 192] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 204] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 204] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 204] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 204] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 226] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 226] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 226] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 227] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 234] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 234] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 234] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 234] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 251] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 252] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 252] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 252] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 266] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 266] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 269] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 269] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 281] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 281] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 281] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 281] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 292] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 292] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 292] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 292] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 310] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 311] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 311] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 311] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 326] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 326] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 326] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 326] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 340] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 340] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 340] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 341] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 355] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 355] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 355] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 355] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 373] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 373] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 373] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 373] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 386] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 386] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 387] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 387] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 403] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 403] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 403] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 405] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 419] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 419] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 419] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 419] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 429] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 429] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 429] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 429] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 445] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 445] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 445] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 446] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 459] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 459] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 459] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 459] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 480] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 480] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 480] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 480] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 487] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 487] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 487] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 487] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 505] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 505] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 505] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 505] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 519] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 522] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 522] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 524] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 538] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 538] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 538] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 538] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 549] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 549] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 549] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 549] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 570] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 570] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 570] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 570] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 577] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 577] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 577] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 577] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 591] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 591] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 591] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 591] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 618] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 618] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 618] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 618] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 649] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 649] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 650] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 650] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 660] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 661] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 661] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 661] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 677] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 677] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 678] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 678] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 688] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 688] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 688] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 688] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 703] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 703] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 703] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 703] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 719] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 719] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 719] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 719] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 733] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 733] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 733] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 733] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 748] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 748] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 748] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 748] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 764] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 765] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 765] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 765] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 778] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 778] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 778] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 778] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 791] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 791] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 792] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 792] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 810] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 810] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 810] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 810] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 826] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 826] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 826] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 826] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 846] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 847] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 847] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 847] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 865] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 865] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 865] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 865] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 878] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 878] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 878] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 878] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 898] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 898] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 898] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 899] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 916] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 916] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 916] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 916] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 930] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 931] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 931] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 931] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 950] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 950] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 950] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 950] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 961] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 961] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 961] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 961] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 977] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 977] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 977] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 977] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 999] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 999] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 999] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:06 999] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 7] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 7] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 7] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 7] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 21] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 21] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 21] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 22] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 44] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 44] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 44] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 44] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 63] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 63] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 63] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 63] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 77] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 77] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 77] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 77] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 92] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 92] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 92] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 94] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 107] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 107] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 107] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 107] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 123] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 123] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 123] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 123] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 138] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 138] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 139] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 139] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 151] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 151] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 152] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 152] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 170] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 171] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 171] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 171] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 184] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 184] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 184] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 184] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 199] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 200] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 200] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 200] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 213] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 213] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 213] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 214] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 232] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 232] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 232] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 232] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 246] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 246] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 246] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 246] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 259] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 259] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 259] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 259] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 277] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 278] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 278] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 278] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 289] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 289] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 289] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 289] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 306] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 306] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 306] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 306] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 321] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 322] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 322] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 322] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 337] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 337] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 337] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 337] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 351] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 351] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 351] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 351] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 367] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 367] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 367] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 367] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 382] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 382] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 382] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 382] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 397] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 398] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 398] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 398] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 412] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 412] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 414] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 414] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 428] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 428] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 428] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 428] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 441] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 441] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 442] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 442] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 457] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 457] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 457] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 457] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 471] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 471] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 471] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 471] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 490] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 490] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 490] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 490] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 498] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 498] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 498] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 498] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 517] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 517] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 517] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 518] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 532] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 532] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 535] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 535] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 546] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 546] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 546] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 546] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 559] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 559] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 559] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 559] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 585] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 586] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 586] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 586] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 594] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 594] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 594] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 594] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 611] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 611] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 611] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 611] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 627] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 628] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 628] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 628] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 642] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 642] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 642] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 642] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 656] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 656] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 656] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 656] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 669] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 669] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 669] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 669] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 687] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 687] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 687] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 687] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 701] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 701] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 701] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 701] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 722] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 722] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 722] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 722] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 737] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 737] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 738] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 738] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 753] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 753] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 753] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 753] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 766] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 766] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 766] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 766] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 780] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 780] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 780] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 780] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 800] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 816] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 816] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 816] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 816] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 830] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 830] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 830] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 830] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 851] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 851] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 851] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 851] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 863] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 863] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 863] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 863] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 875] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 875] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 875] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 875] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 896] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 896] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 898] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 899] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 912] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 912] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 912] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 912] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 932] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 932] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 932] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 932] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 949] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 949] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 949] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 949] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 965] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 965] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 965] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 965] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 982] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 983] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 983] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 983] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 998] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 998] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 998] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:07 998] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 20] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 21] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 21] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 21] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 31] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 31] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 31] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 31] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 46] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 46] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 46] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 46] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 70] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 70] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 70] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 70] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 86] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 86] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 87] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 95] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 95] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 95] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 95] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 118] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 118] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 118] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 118] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 138] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 138] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 138] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 138] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 150] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 150] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 150] [:412] [ERROR] Load shader pipeline error, FMaterial name: Materials/UI/UIDefault.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout
+[07:37:08 150] [:412] [ERROR] Load shader pipeline error, FMaterial name: EngineResouce/Assets/Materials/UI/UIFontText.templatemat pipeline type name: ForwardShadingMainPipeline vertex layout type name: UIVertexLayout

@@ -1,6 +1,6 @@
-STARTLOAD_TRACE_VERSION=2026-05-15-02, session=1, pid=7676, tid=5576
-_GameStart begin: session=1, pid=7676, tid=5576, hWndParent=0x00040160, previousLoadProcess=0x00000000, pszParam=
-_GameStart host window snapshot: session=1, pid=7676, tid=5576, hwndMain=0x00040160, IsWindow=1, IsWindowVisible=0
+STARTLOAD_TRACE_VERSION=2026-05-15-02, session=1, pid=828, tid=8196
+_GameStart begin: session=1, pid=828, tid=8196, hWndParent=0x0004013C, previousLoadProcess=0x00000000, pszParam=
+_GameStart host window snapshot: session=1, pid=828, tid=8196, hwndMain=0x0004013C, IsWindow=1, IsWindowVisible=0
 CleanupStaleIWorldPcProcess begin
 CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
 No running process matched MiniGameApp.exe
@@ -25,9 +25,9 @@ CollectProcessIdsByName finished for harness.exe, match count: 1
 Checking for local update file: MicroMini_new.exe
 Local update file not found, proceeding with normal update check
 [64BitTrace] GetServerVerStatus::Start Is64Bit=1, ConfigKey=SERVERVER_FILENAME_URL_BQ64, DefaultZip=serverBQ64.zip, ResBaseUrl=http://mdownload.mini1.cn/zhengshibeta6416212-12-29/, ResZipName=serverBQ64.zip, LocalCurVerKey=CurVer64, LocalCurVer=1.0.0.0
-[Step 1] download szSerververFileName: http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=20108
-BeginWithCleanup download file:serverBQ64.zip.tmp url:http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=20108
-_GameStart end: session=1, pid=7676, tid=5576, loadProcess=0x00C42978, LoadProcess::Create returned 1, hwndMain=0x00040160, cmd=
+[Step 1] download szSerververFileName: http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=30903
+BeginWithCleanup download file:serverBQ64.zip.tmp url:http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=30903
+_GameStart end: session=1, pid=828, tid=8196, loadProcess=0x0134FA18, LoadProcess::Create returned 1, hwndMain=0x0004013C, cmd=
 [64BitTrace] GetServerVerStatus::OnUpdateStatus download finished, Is64Bit=1, LocalZip=serverBQ64.zip, DatFile=serverver64.dat
 [64BitTrace] Server dat extracted=1, DatFile=serverver64.dat
 [Step 2] unzip serverBQ64.zip: success
@@ -47,10 +47,9 @@ FirstPatchBQCRC32: 1790705113
 FirstPatchBQVer: 3.2.7.1
 FirstPatchBQVer: 3.2.7.1
 [64BitTrace] PatchList init result=1, Is64Bit=1, DatFile=serverver64.dat, PatchCount=1
-_MsgHandle begin: session=1, pid=7676, tid=5576, hWndParent=0x00040160, pendingMsgCount=1, loadProcess=0x00C42978, startupFailed=0
-_MsgHandle dispatching msg: session=1, pid=7676, tid=5576, code=2524, wParam=13252168, lParam=1, loadProcess=0x00C42978
-_MsgHandle before CheckForStart: session=1, loadProcess=0x00C42978
-_MsgHandle before WindowProc: session=1, msg=2524, loadProcess=0x00C42978
+_MsgHandle begin: session=1, pid=828, tid=8196, hWndParent=0x0004013C, pendingMsgCount=1, loadProcess=0x0134FA18, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=828, tid=8196, code=2524, wParam=20764888, lParam=1, loadProcess=0x0134FA18
+_MsgHandle before CheckForStart: session=1, loadProcess=0x0134FA18
+_MsgHandle before WindowProc: session=1, msg=2524, loadProcess=0x0134FA18
 Starting game file check
-_MsgHandle end: session=1, pid=7676, tid=5576, loadProcess=0x00C42978
-_GameStop begin: session=1, pid=7676, tid=5576, loadProcess=0x00C42978, hwndMain=0x00040160
+_MsgHandle end: session=1, pid=828, tid=8196, loadProcess=0x0134FA18
