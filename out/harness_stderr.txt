@@ -1,12 +1,12 @@
 * Hostname was NOT found in DNS cache
-* Adding handle: conn: 0x14d5200
+* Adding handle: conn: 0xbd54a8
 * Adding handle: send: 0
 * Adding handle: recv: 0
 * Curl_addHandleToPipeline: length: 1
-* - Conn 3 (0x14d5200) send_pipe: 1, recv_pipe: 0
-*   Trying 43.168.117.39...
-* Connected to mdownload.mini1.cn (43.168.117.39) port 80 (#3)
-> GET /zhengshibeta6416212-12-29/serverBQ64.zip?version=2034 HTTP/1.1
+* - Conn 3 (0xbd54a8) send_pipe: 1, recv_pipe: 0
+*   Trying 43.146.23.113...
+* Connected to mdownload.mini1.cn (43.146.23.113) port 80 (#3)
+> GET /zhengshibeta6416212-12-29/serverBQ64.zip?version=2788 HTTP/1.1
 Range: bytes=0-
 Host: mdownload.mini1.cn
 Accept: */*
@@ -22,7 +22,7 @@ Accept: */*
 < Content-Length: 5654
 < Connection: keep-alive
 < Access-Control-Allow-Origin: *
-< EO-LOG-UUID: 14718240267333194823
+< EO-LOG-UUID: 14348817031211225009
 < EO-Cache-Status: HIT
 < 
 * Connection #3 to host mdownload.mini1.cn left intact

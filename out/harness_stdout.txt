@@ -1,7 +1,8 @@
 GameStart -> 1
 ReGameStart sent
-MiniGameApp appeared after 4781 ms (iworldpc=1)
+MiniGameApp appeared after 4859 ms (iworldpc=1)
 iworldpc=1 MiniGameApp=1
+ok
 ok
 ok
 ok
