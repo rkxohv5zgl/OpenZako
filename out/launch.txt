@@ -235,3 +235,30 @@ D:\a\OpenZako\OpenZako\game\GameApp.log               2015751 1/1/2027 7:37:07 A
 [2027-01-01 07:37:08] SUCCESS: The process with PID 5604 (child process of PID 7748) has been terminated.
 SUCCESS: The process with PID 7748 (child process of PID 10224) has been terminated.
 
+[2027-01-01 07:40:08] working dir: D:\a\OpenZako\OpenZako\game
+[2027-01-01 07:40:08] exe: D:\a\OpenZako\OpenZako\game\MiniGameApp.exe
+[2027-01-01 07:40:08] env: Microsoft Windows NT 10.0.26100.0 / user runneradmin / session 
+[2027-01-01 07:40:08] started pid=9752, args=parenthwnd=0&baseinfo=YWNjb3VudD1NTldQQyZvcGVuc3RyaW5nPSZhcGlpZD0xMTA*, waiting 60 s
+[2027-01-01 07:41:08] process still running, pid=9752
+[2027-01-01 07:41:08] --- matching processes ---
+[2027-01-01 07:41:08] 
+  Id ProcessName StartTime
+  -- ----------- ---------
+9752 MiniGameApp 1/1/2027 7:40:08 AM
+
+
+[2027-01-01 07:41:08] --- game dir log files ---
+[2027-01-01 07:41:09] 
+FullName                                              Length LastWriteTime
+--------                                              ------ -------------
+D:\a\OpenZako\OpenZako\game\PC4399SDK_RES\LICENSE.txt    577 4/7/2026 12:45:40 PM
+D:\a\OpenZako\OpenZako\game\CEF-LICENSE.txt             1662 12/21/2026 5:25:38 AM
+D:\a\OpenZako\OpenZako\game\GameApp.log                 9038 1/1/2027 7:40:23 AM
+
+
+[2027-01-01 07:41:09] copying D:\a\OpenZako\OpenZako\game\GameApp.log
+[2027-01-01 07:41:09] screenshot saved
+[2027-01-01 07:41:09] stopping process
+[2027-01-01 07:41:09] SUCCESS: The process with PID 8480 (child process of PID 9752) has been terminated.
+SUCCESS: The process with PID 9752 (child process of PID 4156) has been terminated.
+
