@@ -52,8 +52,12 @@ if ($found) {
 }
 
 Say '--- processes ---'
-Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|harness|ACE' } |
+Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|harness|ACE|AntiCheat' } |
   Select-Object Id, ProcessName, StartTime | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
+
+Say '--- window titles ---'
+Get-Process | Where-Object { $_.MainWindowTitle } |
+  Select-Object Id, ProcessName, MainWindowTitle | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
 
 Say '--- game dir logs ---'
 Get-ChildItem $gameDir -Filter *.log -ErrorAction SilentlyContinue |
