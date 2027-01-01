@@ -13,15 +13,15 @@ function Say($text) {
 }
 
 $patched = Join-Path $root 'launcher-test\start.mnw'
-$harness = Join-Path $root 'launcher-test\harness.exe'
+$micro = Join-Path $root 'launcher-test\micro'
 $gameStart = Join-Path $gameDir 'start.mnw'
-$gameHarness = Join-Path $gameDir 'harness.exe'
 
 if (-not (Test-Path $patched)) { Say 'missing patched start.mnw'; exit 1 }
-if (-not (Test-Path $harness)) { Say 'missing harness.exe'; exit 1 }
+if (-not (Test-Path (Join-Path $micro 'MicroMiniNew.exe'))) { Say 'missing micro client'; exit 1 }
 
+Say 'copying micro client files into game dir'
+Copy-Item (Join-Path $micro '*') $gameDir -Recurse -Force
 Copy-Item $patched $gameStart -Force
-Copy-Item $harness $gameHarness -Force
 
 # 64-bit route uses *64 list files; provide copies of the 32-bit lists
 Copy-Item (Join-Path $gameDir 'md5filesdata.dat') (Join-Path $gameDir 'md5filesdata64.dat') -Force
@@ -33,19 +33,21 @@ Set-Content -Path (Join-Path $gameDir 'skipcheck.txt') -Value $skip -Encoding As
 Say "skipcheck.txt: $(Get-Content (Join-Path $gameDir 'skipcheck.txt') -Raw)"
 Say "start.mnw sha256: $((Get-FileHash $gameStart -Algorithm SHA256).Hash.ToLower())"
 
-$hout = Join-Path $outDir 'harness_stdout.txt'
-$herr = Join-Path $outDir 'harness_stderr.txt'
+Say 'running MicroMiniNew.exe'
+$p = Start-Process -FilePath (Join-Path $gameDir 'MicroMiniNew.exe') -WorkingDirectory $gameDir -PassThru
+Say "MicroMiniNew pid=$($p.Id)"
 
-Say 'running harness (start.mnw GameStart -> ReGameStart -> MsgHandle loop)'
-$p = Start-Process -FilePath $gameHarness -ArgumentList '180' -WorkingDirectory $gameDir -PassThru -NoNewWindow -RedirectStandardOutput $hout -RedirectStandardError $herr
-if (-not $p.WaitForExit(300000)) { Say 'harness timeout'; & taskkill.exe /PID $p.Id /T /F | Out-Null }
-else { Say "harness exit=$($p.ExitCode)" }
-
-if (Test-Path $hout) { Say '--- harness stdout ---'; Get-Content $hout | ForEach-Object { Say $_ } }
-if (Test-Path $herr) { Say '--- harness stderr ---'; Get-Content $herr | ForEach-Object { Say $_ } }
+$t0 = Get-Date
+$found = $false
+while (((Get-Date) - $t0).TotalSeconds -lt 150) {
+  if (Get-Process -Name MiniGameApp -ErrorAction SilentlyContinue) { $found = $true; break }
+  Start-Sleep -Milliseconds 500
+}
+if ($found) { Say "MiniGameApp appeared after $([int]((Get-Date) - $t0).TotalSeconds) s" }
+else { Say 'MiniGameApp not seen in 150s' }
 
 Say '--- processes ---'
-Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|libiworld|ACE|harness' } |
+Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|harness|ACE' } |
   Select-Object Id, ProcessName, StartTime | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
 
 Say '--- game dir logs ---'
@@ -57,7 +59,7 @@ foreach ($lf in @('Launch.log', 'GameApp.log')) {
   if (Test-Path $src) {
     Copy-Item $src (Join-Path $outDir ("launcher_" + $lf)) -Force
     Say "--- $lf (tail) ---"
-    Get-Content $src -Tail 25 | ForEach-Object { Say $_ }
+    Get-Content $src -Tail 20 | ForEach-Object { Say $_ }
   }
 }
 
@@ -76,7 +78,7 @@ try {
 }
 
 Say 'stopping processes'
-Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|harness' } |
+Get-Process | Where-Object { $_.ProcessName -match 'MiniGame|iworld|MicroMini|harness' } |
   ForEach-Object { & taskkill.exe /PID $_.Id /T /F | Out-Null }
 
 exit 0
