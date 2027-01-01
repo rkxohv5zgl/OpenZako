@@ -1,0 +1,56 @@
+STARTLOAD_TRACE_VERSION=2026-05-15-02, session=1, pid=5164, tid=6720
+_GameStart begin: session=1, pid=5164, tid=6720, hWndParent=0x00050204, previousLoadProcess=0x00000000, pszParam=
+_GameStart host window snapshot: session=1, pid=5164, tid=6720, hwndMain=0x00050204, IsWindow=1, IsWindowVisible=0
+CleanupStaleIWorldPcProcess begin
+CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+No running process matched MiniGameApp.exe
+CollectProcessIdsByName finished for iworldpc.exe, match count: 0
+No running process matched iworldpc.exe
+CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+No running process matched MiniGameApp.exe
+CollectProcessIdsByName finished for iworldpc.exe, match count: 0
+No running process matched iworldpc.exe
+No live process remained for iworldpc.exe after handle-state verification
+CollectProcessIdsByName finished for AntiPluginScanProcess.exe, match count: 0
+No running process matched AntiPluginScanProcess.exe
+No live process remained for AntiPluginScanProcess.exe after handle-state verification
+CollectProcessIdsByName finished for MiniGameApp.exe, match count: 0
+CollectProcessIdsByName finished for harness.exe, match count: 1
+[GrayRouting] curver for 64-bit route received: 3.2.4.5
+[GrayRouting] Detected 32->64 switch, forcing 64-bit initial package reset
+[GrayRouting] Refreshed load URLs, gray=1, primary=http://mdownload.mini1.cn/zhengshibeta6416212-12-29/, secondary=http://ww-mdownload.mini1.cn/zhengshibeta6416212-12-29/
+[GrayRouting] Refresh finished, prev=0, current=1
+[64BitGuard] PE machine check: libEngine.dll machine=0x014c
+[64BitGuard] Expected 64-bit package but libEngine.dll is x86, forcing 64-bit initial package reset
+Checking for local update file: MicroMini_new.exe
+Local update file not found, proceeding with normal update check
+[64BitTrace] GetServerVerStatus::Start Is64Bit=1, ConfigKey=SERVERVER_FILENAME_URL_BQ64, DefaultZip=serverBQ64.zip, ResBaseUrl=http://mdownload.mini1.cn/zhengshibeta6416212-12-29/, ResZipName=serverBQ64.zip, LocalCurVerKey=CurVer64, LocalCurVer=1.0.0.0
+[Step 1] download szSerververFileName: http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=19321
+BeginWithCleanup download file:serverBQ64.zip.tmp url:http://mdownload.mini1.cn/zhengshibeta6416212-12-29/serverBQ64.zip?version=19321
+_GameStart end: session=1, pid=5164, tid=6720, loadProcess=0x0149D088, LoadProcess::Create returned 1, hwndMain=0x00050204, cmd=
+[64BitTrace] GetServerVerStatus::OnUpdateStatus download finished, Is64Bit=1, LocalZip=serverBQ64.zip, DatFile=serverver64.dat
+[64BitTrace] Server dat extracted=1, DatFile=serverver64.dat
+[Step 2] unzip serverBQ64.zip: success
+[64BitTrace] PatchList::Init enter, Is64Bit=1, ServerDat=serverver64.dat
+[64BitTrace] PatchList::Init before libCreate, Is64Bit=1
+[64BitTrace] PatchList::Init libCreate ok, Is64Bit=1
+[64BitTrace] PatchList::Init before LoadResScript, ServerDat=serverver64.dat
+[64BitTrace] PatchList::Init LoadResScript ok, ServerDat=serverver64.dat
+[64BitTrace] PatchList::Init GetResObjectRoot ok, ServerDat=serverver64.dat
+[64BitTrace] PatchList::Init Is64Bit=1, ServerDat=serverver64.dat, LocalFirstPatchKey=FIRST_PATCH_BQ64, LocalFirstPatch=, LocalFirstPatchCRC32=0, LocalFirstPatchStatus=0, ServerCurVer=3.2.7.1
+[64BitTrace] PatchList::Init server first patch fields, Is64Bit=1, ServerFirstPatch=firstpatch64-3.2.7.1.7z, ServerFirstPatchCRC32=1790705113, ServerFirstPatchVer=3.2.7.1
+Reading server config: szServerFirstPatchBQ=FIRST_PATCH_BQ, strFirst_Patch_Bq=firstpatch64-3.2.7.1.7z, Is64Bit=1
+FirstPatch: firstpatch64-3.2.7.1.7z
+FirstPatchStatus: 0
+FirstPatchBQ: firstpatch64-3.2.7.1.7z
+FirstPatchBQCRC32: 1790705113
+FirstPatchBQVer: 3.2.7.1
+FirstPatchBQVer: 3.2.7.1
+[64BitTrace] PatchList init result=1, Is64Bit=1, DatFile=serverver64.dat, PatchCount=1
+_MsgHandle begin: session=1, pid=5164, tid=6720, hWndParent=0x00050204, pendingMsgCount=1, loadProcess=0x0149D088, startupFailed=0
+_MsgHandle dispatching msg: session=1, pid=5164, tid=6720, code=2524, wParam=22260152, lParam=1, loadProcess=0x0149D088
+_MsgHandle before CheckForStart: session=1, loadProcess=0x0149D088
+_MsgHandle before WindowProc: session=1, msg=2524, loadProcess=0x0149D088
+Starting game file check
+_MsgHandle end: session=1, pid=5164, tid=6720, loadProcess=0x0149D088
+_GameStop begin: session=1, pid=5164, tid=6720, loadProcess=0x0149D088, hwndMain=0x00050204
