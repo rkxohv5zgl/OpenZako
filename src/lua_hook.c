@@ -1,13 +1,9 @@
 /*
  * lua_hook.c - inject a Lua chunk into the game's Lua VM
  *
- * Two IAT slots are hooked:
- *   libiworld.dll + 0x13DE4F0  -> luaL_loadstring (imported from lua51.dll)
- *   libtolua.dll  + 0x0000C120 -> luaL_loadbuffer (imported from lua51.dll)
- *
- * A thread waits for the modules, replaces the slots with our wrappers, and on
- * the first call loads our chunk into that lua_State (caller's thread, so the
- * VM is in a safe state).
+ * Hooks luaL_loadstring / luaL_loadbuffer IAT slots of every game module that
+ * imports them. On the first call the wrapper loads our chunk into the same
+ * lua_State (on the caller's thread, so the VM is in a safe state).
  */
 #include <windows.h>
 
@@ -28,6 +24,21 @@ static const char *PAYLOAD =
     "    if h then h:write('injected\\n'); h:close() end\n"
     "  end\n"
     "end)\n";
+
+typedef struct {
+    const char *mod;
+    DWORD rva;
+    int is_buffer;
+    int patched;
+} Slot;
+
+static Slot g_slots[] = {
+    { "libiworld.dll",            0x013DE4F0, 0, 0 },
+    { "libtolua.dll",             0x0000C120, 1, 0 },
+    { "libMiniBaseEngine.dll",    0x005E8CD4, 0, 0 },
+    { "libMiniBaseEngine.dll",    0x005E8D9C, 1, 0 },
+    { "libSandboxEngineDriver.dll", 0x004EE448, 1, 0 },
+};
 
 static void marker(const char *name, const char *text)
 {
@@ -65,20 +76,41 @@ static int __cdecl hook_lb(void *L, const char *buff, size_t sz, const char *nam
     return real_lb(L, buff, sz, name);
 }
 
+static void patch_slots(void)
+{
+    unsigned i;
+    for (i = 0; i < sizeof(g_slots) / sizeof(g_slots[0]); i++) {
+        Slot *s = &g_slots[i];
+        HMODULE h;
+        DWORD *slot;
+        DWORD old;
+        if (s->patched) continue;
+        h = GetModuleHandleA(s->mod);
+        if (!h) continue;
+        slot = (DWORD *)((char *)h + s->rva);
+        if (VirtualProtect(slot, 4, PAGE_READWRITE, &old)) {
+            *slot = s->is_buffer ? (DWORD)(DWORD_PTR)&hook_lb : (DWORD)(DWORD_PTR)&hook_ls;
+            VirtualProtect(slot, 4, old, &old);
+            s->patched = 1;
+            {
+                char buf[96];
+                wsprintfA(buf, "patched %s+0x%X\n", s->mod, s->rva);
+                marker("luahook3.txt", buf);
+            }
+        }
+    }
+}
+
 static DWORD WINAPI hook_thread(LPVOID p)
 {
-    HMODULE hw = NULL, ht = NULL, hl = NULL;
+    HMODULE hl;
     int i;
 
-    for (i = 0; i < 1200; i++) {
-        hw = GetModuleHandleA("libiworld.dll");
-        ht = GetModuleHandleA("libtolua.dll");
-        if (hw && ht) break;
+    for (i = 0; i < 600; i++) {
+        hl = GetModuleHandleA("lua51.dll");
+        if (hl) break;
         Sleep(100);
     }
-    if (!hw) { marker("luahook.txt", "libiworld not found\n"); return 0; }
-
-    hl = GetModuleHandleA("lua51.dll");
     if (!hl) { marker("luahook.txt", "lua51 not found\n"); return 0; }
 
     real_ls = (luaL_loadstring_t)GetProcAddress(hl, "luaL_loadstring");
@@ -86,25 +118,9 @@ static DWORD WINAPI hook_thread(LPVOID p)
     real_pcall = (lua_pcall_t)GetProcAddress(hl, "lua_pcall");
     if (!real_ls || !real_lb || !real_pcall) { marker("luahook.txt", "proc not found\n"); return 0; }
 
-    {
-        DWORD *slot = (DWORD *)((char *)hw + 0x13DE4F0);
-        DWORD old;
-        if (VirtualProtect(slot, 4, PAGE_READWRITE, &old)) {
-            *slot = (DWORD)(DWORD_PTR)&hook_ls;
-            VirtualProtect(slot, 4, old, &old);
-            marker("luahook.txt", "iworld loadstring patched\n");
-        }
-    }
-    if (ht) {
-        DWORD *slot = (DWORD *)((char *)ht + 0x0000C120);
-        DWORD old;
-        if (VirtualProtect(slot, 4, PAGE_READWRITE, &old)) {
-            *slot = (DWORD)(DWORD_PTR)&hook_lb;
-            VirtualProtect(slot, 4, old, &old);
-            marker("luahook3.txt", "tolua loadbuffer patched\n");
-        }
-    } else {
-        marker("luahook3.txt", "libtolua not loaded\n");
+    for (i = 0; i < 600; i++) {
+        patch_slots();
+        Sleep(100);
     }
     return 0;
 }
