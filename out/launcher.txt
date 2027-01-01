@@ -6807,3 +6807,15 @@ Launch.log   52416 1/1/2027 8:47:57 AM
 [2027-01-01 09:32:54] Launch.log: 51945 bytes
 [2027-01-01 09:32:54] GameApp.log: 4697652 bytes
 [2027-01-01 09:32:54] stopping processes
+[2027-01-01 10:15:06] copying micro client files into game dir
+[2027-01-01 10:15:06] running MicroMiniNew.exe
+[2027-01-01 10:15:06] MicroMiniNew pid=9052
+[2027-01-01 10:15:06] sleeping 90s
+[2027-01-01 10:16:36] --- lua hook markers ---
+[2027-01-01 10:16:36] luahook.txt: hook fired 
+[2027-01-01 10:16:36] luahook2.txt: payload loaded 
+[2027-01-01 10:16:36] luahook3.txt: patched libSandboxEngineDriver.dll+0x4EE448 
+[2027-01-01 10:16:36] lua_inject.txt: injected 
+[2027-01-01 10:16:36] Launch.log: 52518 bytes
+[2027-01-01 10:16:36] GameApp.log: 4330127 bytes
+[2027-01-01 10:16:36] stopping processes
