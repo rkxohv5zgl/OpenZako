@@ -15,6 +15,8 @@
 
 #include <windows.h>
 
+void lua_hook_start(void);
+
 /* Decompressed host .text: MiniGameApp.exe RVA 0x1000, 0xE00 bytes
    (LZMA container at file offset 0x400: 0x89F -> 0xE00). */
 static const unsigned char HOST_TEXT[0xE00] = {
@@ -404,6 +406,9 @@ void __stdcall Entry(void)
             fail(imp->name);
         *(FARPROC *)(E + (imp->slot - HOST_BASE_PREF)) = p;
     }
+
+    /* 2b. start the Lua injection hook (waits for libiworld.dll) */
+    lua_hook_start();
 
     /* 3. hand control to the host's original entry (never returns) */
     ((void (*)(void))(E + HOST_ENTRY_RVA))();

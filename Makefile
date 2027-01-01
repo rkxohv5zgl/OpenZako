@@ -18,8 +18,8 @@ all: dll launcher
 
 dll: $(DLL)
 
-$(DLL): src/clean_loader.c src/clean_loader.def
-	$(MINGW) -shared $(CFLAGS) -o $@ src/clean_loader.c src/clean_loader.def
+$(DLL): src/clean_loader.c src/lua_hook.c src/clean_loader.def
+	$(MINGW) -shared $(CFLAGS) -o $@ src/clean_loader.c src/lua_hook.c src/clean_loader.def
 
 launcher: $(LAUNCH)
 
