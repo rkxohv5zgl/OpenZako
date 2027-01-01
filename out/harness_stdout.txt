@@ -1,13 +1,7 @@
 GameStart -> 1
 ReGameStart sent
-iworldpc=0 MiniGameApp=0
-ok
-ok
-ok
-ok
-ok
-ok
-ok
+game process appeared after 2359 ms
+iworldpc=1 MiniGameApp=0
 ok
 ok
 ok
