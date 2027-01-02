@@ -539,3 +539,35 @@ D:\a\OpenZako\OpenZako\game\luahook3.txt                   44 1/1/2027 10:14:08 
 [2027-01-01 10:15:05] SUCCESS: The process with PID 6376 (child process of PID 1968) has been terminated.
 SUCCESS: The process with PID 1968 (child process of PID 7480) has been terminated.
 
+[2027-01-02 02:20:14] working dir: D:\a\OpenZako\OpenZako\game
+[2027-01-02 02:20:14] exe: D:\a\OpenZako\OpenZako\game\MiniGameApp.exe
+[2027-01-02 02:20:14] env: Microsoft Windows NT 10.0.26100.0 / user runneradmin / session 
+[2027-01-02 02:20:14] started pid=9560, args=parenthwnd=0&baseinfo=YWNjb3VudD1NTldQQyZvcGVuc3RyaW5nPSZhcGlpZD0xMTA*, waiting 60 s
+[2027-01-02 02:21:14] process still running, pid=9560
+[2027-01-02 02:21:14] --- matching processes ---
+[2027-01-02 02:21:15] 
+  Id ProcessName StartTime
+  -- ----------- ---------
+9560 MiniGameApp 1/2/2027 2:20:14 AM
+
+
+[2027-01-02 02:21:15] --- game dir log files ---
+[2027-01-02 02:21:15] 
+FullName                                               Length LastWriteTime
+--------                                               ------ -------------
+D:\a\OpenZako\OpenZako\game\PC4399SDK_RES\LICENSE.txt     577 4/7/2026 12:45:40 PM
+D:\a\OpenZako\OpenZako\game\CEF-LICENSE.txt              1662 12/21/2026 5:25:38 AM
+D:\a\OpenZako\OpenZako\game\GameApp.log               3052877 1/2/2027 2:21:15 AM
+D:\a\OpenZako\OpenZako\game\lua_chunk_name.txt             18 1/2/2027 2:20:53 AM
+D:\a\OpenZako\OpenZako\game\lua_env.txt                242251 1/2/2027 2:20:53 AM
+D:\a\OpenZako\OpenZako\game\luahook.txt                    11 1/2/2027 2:20:53 AM
+D:\a\OpenZako\OpenZako\game\luahook2.txt                   15 1/2/2027 2:20:53 AM
+D:\a\OpenZako\OpenZako\game\luahook3.txt                   44 1/2/2027 2:20:16 AM
+
+
+[2027-01-02 02:21:15] copying D:\a\OpenZako\OpenZako\game\GameApp.log
+[2027-01-02 02:21:15] screenshot saved
+[2027-01-02 02:21:15] stopping process
+[2027-01-02 02:21:16] SUCCESS: The process with PID 6364 (child process of PID 9560) has been terminated.
+SUCCESS: The process with PID 9560 (child process of PID 5784) has been terminated.
+
