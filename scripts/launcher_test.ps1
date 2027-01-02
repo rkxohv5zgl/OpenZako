@@ -34,7 +34,7 @@ Say 'sleeping 90s'
 Start-Sleep -Seconds 90
 
 Say '--- lua hook markers ---'
-foreach ($mf in @('luahook.txt', 'luahook2.txt', 'luahook3.txt', 'lua_inject.txt', 'lua_env.txt', 'lua_chunk_name.txt')) {
+foreach ($mf in @('luahook.txt', 'luahook2.txt', 'luahook3.txt', 'lua_inject.txt', 'lua_env.txt', 'lua_chunk_name.txt', 'lua_api.txt')) {
   $mp = Join-Path $gameDir $mf
   if (Test-Path $mp) {
     Copy-Item $mp (Join-Path $outDir $mf) -Force
