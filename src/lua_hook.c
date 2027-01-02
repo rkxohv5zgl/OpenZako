@@ -17,13 +17,43 @@ static lua_pcall_t real_pcall;
 static int injected = 0;
 
 static const char *PAYLOAD =
-    "local ok = pcall(function()\n"
-    "  local f = io and io.open\n"
-    "  if f then\n"
-    "    local h = f('lua_inject.txt', 'w')\n"
-    "    if h then h:write('injected\\n'); h:close() end\n"
+    "local out = {}\n"
+    "local function w(s) out[#out+1] = tostring(s) end\n"
+    "local ok, err = pcall(function()\n"
+    "  w(\"== _VERSION ==\")\n"
+    "  w(_VERSION)\n"
+    "  local n = 0\n"
+    "  for _ in pairs(_G) do n = n + 1 end\n"
+    "  w(\"== _G (\" .. n .. \") ==\")\n"
+    "  local names = {}\n"
+    "  for k, v in pairs(_G) do names[#names+1] = k end\n"
+    "  table.sort(names, function(a,b) return tostring(a) < tostring(b) end)\n"
+    "  for _, k in ipairs(names) do\n"
+    "    local v = _G[k]\n"
+    "    local extra = \"\"\n"
+    "    if type(v) == \"table\" then\n"
+    "      local c = 0\n"
+    "      for _ in pairs(v) do c = c + 1 end\n"
+    "      extra = \" (\" .. c .. \")\"\n"
+    "    elseif type(v) == \"string\" then\n"
+    "      extra = \" = \" .. string.sub(v, 1, 60)\n"
+    "    elseif type(v) == \"number\" or type(v) == \"boolean\" then\n"
+    "      extra = \" = \" .. tostring(v)\n"
+    "    end\n"
+    "    w(tostring(k) .. \"\\t\" .. type(v) .. extra)\n"
     "  end\n"
-    "end)\n";
+    "  w(\"== package.loaded ==\")\n"
+    "  if package and package.loaded then\n"
+    "    local ns = {}\n"
+    "    for k in pairs(package.loaded) do ns[#ns+1] = tostring(k) end\n"
+    "    table.sort(ns)\n"
+    "    for _, k in ipairs(ns) do w(k) end\n"
+    "  end\n"
+    "end)\n"
+    "if not ok then w(\"ERR \" .. tostring(err)) end\n"
+    "local f = io.open(\"lua_env.txt\", \"w\")\n"
+    "if f then f:write(table.concat(out, \"\\n\")); f:close() end\n"
+    "\n";
 
 typedef struct {
     const char *mod;
@@ -72,6 +102,7 @@ static int __cdecl hook_ls(void *L, const char *s)
 
 static int __cdecl hook_lb(void *L, const char *buff, size_t sz, const char *name)
 {
+    if (!injected) marker("lua_chunk_name.txt", name ? name : "(null)");
     try_inject(L);
     return real_lb(L, buff, sz, name);
 }
